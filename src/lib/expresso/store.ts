@@ -1,5 +1,5 @@
 import { useQuery } from "@tanstack/react-query";
-import { loadDataset } from "./parser";
+import { loadPrecomputedDataset } from "./dataset";
 import type { Channel, Dataset, Evaluation } from "./types";
 import { computeNps, zoneOf, isLowSample } from "./nps";
 import { useMemo, useState, useCallback } from "react";
@@ -8,7 +8,7 @@ import { useMonth, monthInFilter } from "./month-context";
 export function useDataset() {
   return useQuery<Dataset>({
     queryKey: ["expresso-dataset"],
-    queryFn: () => loadDataset(),
+    queryFn: () => loadPrecomputedDataset(),
     staleTime: Infinity,
   });
 }
