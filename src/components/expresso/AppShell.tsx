@@ -24,6 +24,7 @@ import {
   ShieldCheck,
   Users,
   BookMarked,
+  Menu,
 } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { cn } from "@/lib/utils";
@@ -31,6 +32,7 @@ import { useDataset } from "@/lib/expresso/store";
 import { MonthProvider, useMonth, MONTH_OPTIONS, monthLabel } from "@/lib/expresso/month-context";
 import { useAuth } from "@/lib/auth-context";
 import { Expresso, withExpresso } from "./Brand";
+import { Sheet, SheetContent, SheetTitle } from "@/components/ui/sheet";
 
 const NAV = [
   { to: "/capa", label: "Capa", icon: BookOpen },
@@ -308,6 +310,9 @@ function MonthSelect() {
 function AppShellInner() {
   const path = useRouterState({ select: (s) => s.location.pathname });
   const { isLoading, error } = useDataset();
+  const [menuOpen, setMenuOpen] = useState(false);
+  // Fecha o menu do celular ao navegar
+  useEffect(() => setMenuOpen(false), [path]);
   return (
     <div className="flex min-h-screen w-full bg-background">
       <aside className="sticky top-0 hidden h-screen w-72 shrink-0 flex-col bg-sidebar text-sidebar-foreground lg:flex">
@@ -330,18 +335,53 @@ function AppShellInner() {
         </div>
       </aside>
 
-      <div className="flex min-w-0 flex-1 flex-col">
-        <header className="sticky top-0 z-20 border-b border-border bg-background/85 backdrop-blur">
-          <div className="flex items-center justify-between gap-4 px-6 py-4">
-            <div>
-              <h1 className="font-display text-lg font-bold leading-tight text-primary-dark">
-                Painel Executivo de Monitoramento das Avaliações no <Expresso />
-              </h1>
-              <p className="text-xs text-muted-foreground">
-                Programa <Expresso /> · Governo do Estado de Goiás
-              </p>
+      <Sheet open={menuOpen} onOpenChange={setMenuOpen}>
+        <SheetContent
+          side="left"
+          className="w-[85vw] max-w-72 border-sidebar-border bg-sidebar p-0 text-sidebar-foreground [&>button]:text-sidebar-foreground"
+        >
+          <SheetTitle className="sr-only">Menu</SheetTitle>
+          <div className="flex h-full flex-col">
+            <div className="flex items-center gap-3 border-b border-sidebar-border px-5 py-4">
+              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gold font-display text-base font-bold text-gold-foreground">
+                E
+              </div>
+              <div className="font-display text-sm font-bold leading-tight">
+                <Expresso />
+                <div className="text-[11px] font-normal text-sidebar-foreground/70">
+                  Painel Executivo
+                </div>
+              </div>
             </div>
-            <div className="flex items-center gap-3">
+            <nav className="flex-1 overflow-y-auto px-3 py-3">
+              <NavList path={path} />
+            </nav>
+          </div>
+        </SheetContent>
+      </Sheet>
+
+      <div className="flex min-w-0 flex-1 flex-col">
+        <header className="z-20 border-b lg:sticky lg:top-0 border-border bg-background/95 backdrop-blur">
+          <div className="flex flex-col gap-2 px-3 py-3 sm:px-6 sm:py-4 lg:flex-row lg:items-center lg:justify-between lg:gap-4">
+            <div className="flex min-w-0 items-center gap-2">
+              <button
+                type="button"
+                onClick={() => setMenuOpen(true)}
+                className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-border bg-card text-foreground lg:hidden"
+                aria-label="Abrir menu"
+              >
+                <Menu className="h-5 w-5" />
+              </button>
+              <div className="min-w-0">
+                <h1 className="font-display text-sm font-bold leading-tight text-primary-dark sm:text-lg">
+                  Painel Executivo de Monitoramento das Avaliações no <Expresso />
+                </h1>
+                <p className="truncate text-[11px] text-muted-foreground sm:text-xs">
+                  Programa <Expresso /> · Governo do Estado de Goiás
+                </p>
+              </div>
+            </div>
+            <div className="flex flex-wrap items-center gap-2 sm:gap-3">
               <MonthSelect />
               <AuthBadge />
               {isLoading && (
@@ -359,7 +399,7 @@ function AppShellInner() {
             </div>
           </div>
         </header>
-        <main className="flex-1 px-4 py-6 sm:px-6 lg:px-8">
+        <main className="min-w-0 flex-1 px-3 py-4 sm:px-6 sm:py-6 lg:px-8">
           <Outlet />
         </main>
       </div>

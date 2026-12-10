@@ -28,7 +28,7 @@ export const Route = createFileRoute("/capa")({
 
 function CapaPage() {
   return (
-    <div className="relative -mx-4 -my-6 h-[calc(100vh-5rem)] overflow-hidden sm:-mx-6 lg:-mx-8">
+    <div className="relative -mx-3 -my-4 h-[calc(100vh-5rem)] overflow-hidden sm:-mx-6 sm:-my-6 lg:-mx-8">
       {/* Fundo esverdeado em camadas */}
       <div className="absolute inset-0 bg-[linear-gradient(135deg,oklch(0.30_0.10_150)_0%,oklch(0.42_0.13_148)_45%,oklch(0.55_0.15_145)_100%)]" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_85%_15%,oklch(0.80_0.14_85/0.25),transparent_55%),radial-gradient(circle_at_10%_90%,oklch(0.65_0.18_145/0.35),transparent_50%)]" />
