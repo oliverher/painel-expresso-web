@@ -1,3 +1,4 @@
+import { fmtDec, fmtPct } from "@/lib/expresso/format";
 import {
   ResponsiveContainer,
   PieChart,
@@ -26,7 +27,7 @@ export function NpsDistribution({ nps, height = 220 }: { nps: NpsResult; height?
     { name: "Promotores (9-10)", value: nps.promoters, fill: C.promotor },
   ];
   const fmt = (n: number) => n.toLocaleString("pt-BR");
-  const pct = (n: number) => (nps.total ? (n / nps.total) * 100 : 0).toFixed(2);
+  const pct = (n: number) => fmtDec(nps.total ? (n / nps.total) * 100 : 0);
   return (
     <div className="flex flex-col items-stretch gap-4 sm:flex-row sm:items-center">
       <div className="min-w-0 flex-1">
@@ -132,13 +133,13 @@ export function HorizontalBars({
           stroke="var(--muted-foreground)"
         />
         <Tooltip
-          formatter={(v: any, _n, p: any) => [`${v} (${p.payload.pct.toFixed(2)}%)`, "Marcações"]}
+          formatter={(v: any, _n, p: any) => [`${v} (${fmtPct(p.payload.pct)})`, "Marcações"]}
         />
         <Bar dataKey="count" fill={color} radius={[0, 6, 6, 0]}>
           <LabelList
             dataKey={showPct ? "pct" : "count"}
             position="right"
-            formatter={(v: any) => (showPct ? `${Number(v).toFixed(2)}%` : v)}
+            formatter={(v: any) => (showPct ? fmtPct(Number(v)) : v)}
             style={{ fill: "var(--muted-foreground)", fontSize: 11 }}
           />
         </Bar>

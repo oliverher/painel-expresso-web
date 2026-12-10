@@ -72,7 +72,12 @@ export function zoneOf(nps: number): NpsZone {
 
 export function formatNps(n: number): string {
   if (!isFinite(n)) return "—";
-  return `${n >= 0 ? "+" : ""}${n.toFixed(2)}`;
+  // Padrão brasileiro (vírgula decimal); zero e positivos levam "+".
+  const v = Math.abs(n).toLocaleString("pt-BR", {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  });
+  return `${n >= 0 ? "+" : "-"}${v}`;
 }
 
 export function titleCase(s: string): string {

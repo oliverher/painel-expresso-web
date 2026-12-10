@@ -34,6 +34,10 @@
   --color-success: var(--success);
   --color-warning: var(--warning);
   --color-danger: var(--danger);
+  --color-success-strong: var(--success-strong);
+  --color-warning-strong: var(--warning-strong);
+  --color-danger-strong: var(--danger-strong);
+  --color-border-strong: var(--border-strong);
   --color-info: var(--info);
   --color-border: var(--border);
   --color-input: var(--input);
@@ -52,7 +56,8 @@
   --radius: 0.75rem;
 
   /* Institutional palette - EXPRESSO Goiás */
-  --background: oklch(0.99 0.005 145);
+  /* Fundo levemente tingido para os cartões brancos se destacarem */
+  --background: oklch(0.965 0.012 145);
   --foreground: oklch(0.22 0.04 150);
 
   --card: oklch(1 0 0);
@@ -87,8 +92,15 @@
   --danger: oklch(0.58 0.22 27);
   --info: oklch(0.6 0.14 230);
 
-  --border: oklch(0.92 0.01 145);
-  --input: oklch(0.92 0.01 145);
+  /* Versões escuras para TEXTO sobre fundo claro (contraste >= 4,5:1) */
+  --success-strong: oklch(0.42 0.12 148);
+  --warning-strong: oklch(0.45 0.1 65);
+  --danger-strong: oklch(0.47 0.19 27);
+
+  /* Molduras: contraste suficiente para delimitar os cartões */
+  --border: oklch(0.84 0.02 145);
+  --border-strong: oklch(0.72 0.03 148);
+  --input: oklch(0.84 0.02 145);
   --ring: oklch(0.5 0.14 148);
 
   /* Sidebar - verde escuro */
@@ -118,7 +130,11 @@
   --muted-foreground: oklch(0.7 0.02 145);
   --accent: oklch(0.32 0.06 150);
   --accent-foreground: oklch(0.96 0.01 145);
-  --border: oklch(1 0 0 / 12%);
+  --border: oklch(1 0 0 / 18%);
+  --border-strong: oklch(1 0 0 / 30%);
+  --success-strong: oklch(0.8 0.14 148);
+  --warning-strong: oklch(0.85 0.12 80);
+  --danger-strong: oklch(0.78 0.15 27);
   --input: oklch(1 0 0 / 15%);
   --ring: oklch(0.65 0.15 148);
 }
@@ -148,6 +164,9 @@
   }
   .bg-grad-gold {
     background: linear-gradient(135deg, var(--gold), oklch(0.72 0.16 75));
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums;
   }
   .text-balance {
     text-wrap: balance;

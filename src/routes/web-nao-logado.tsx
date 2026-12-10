@@ -98,14 +98,16 @@ function WebNaoLogado() {
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         <KpiCard
           label="Principal ponto de melhoria"
-          value={<span className="text-base">{imp[0]?.label ?? "—"}</span>}
+          valueKind="text"
+          value={imp[0]?.label ?? "—"}
           hint={imp[0] && `${imp[0].count} marcações`}
           icon={AlertTriangle}
           tone="danger"
         />
         <KpiCard
           label="Principal ponto de destaque"
-          value={<span className="text-base">{high[0]?.label ?? "—"}</span>}
+          valueKind="text"
+          value={high[0]?.label ?? "—"}
           hint={high[0] && `${high[0].count} marcações`}
           icon={Sparkles}
           tone="gold"

@@ -3,7 +3,8 @@ import { loadPrecomputedDataset } from "./dataset";
 import type { Channel, Dataset, Evaluation } from "./types";
 import { computeNps, zoneOf, isLowSample } from "./nps";
 import { useMemo, useState, useCallback } from "react";
-import { useMonth, monthInFilter } from "./month-context";
+import { useMonth, monthInFilter, previousPeriod, type MonthFilter } from "./month-context";
+import type { DeltaInfo } from "@/components/expresso/KpiCard";
 
 export function useDataset() {
   return useQuery<Dataset>({
@@ -20,6 +21,42 @@ export function useEvaluations(): Evaluation[] {
     const all = data?.evaluations ?? [];
     return all.filter((e) => monthInFilter(e.month, month));
   }, [data, month]);
+}
+
+/** Avaliações do período imediatamente anterior ao filtro atual (ou null se não houver comparação). */
+export function usePreviousPeriod(): {
+  filter: MonthFilter;
+  label: string;
+  evals: Evaluation[];
+} | null {
+  const { data } = useDataset();
+  const { month } = useMonth();
+  return useMemo(() => {
+    if (!data) return null;
+    const months = new Set<number>();
+    for (const e of data.evaluations) if (e.month) months.add(e.month);
+    const prev = previousPeriod(month, [...months]);
+    if (!prev) return null;
+    const evals = data.evaluations.filter((e) => monthInFilter(e.month, prev.filter));
+    return evals.length ? { ...prev, evals } : null;
+  }, [data, month]);
+}
+
+/** Variação em pontos (NPS, p.p.) entre o período atual e o anterior. */
+export function deltaPoints(
+  cur: number,
+  prev: number | null | undefined,
+  unit: "pts" | "pp" = "pts",
+  higherIsBetter = true,
+): DeltaInfo | null {
+  if (prev == null || !isFinite(cur) || !isFinite(prev)) return null;
+  return { value: cur - prev, unit, higherIsBetter };
+}
+
+/** Variação relativa (%) entre o período atual e o anterior. */
+export function deltaPercent(cur: number, prev: number | null | undefined): DeltaInfo | null {
+  if (prev == null || prev <= 0 || !isFinite(cur)) return null;
+  return { value: ((cur - prev) / prev) * 100, unit: "%" };
 }
 
 export function useChannelEvaluations(channel: Channel) {

@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { fmtPct } from "@/lib/expresso/format";
 import {
   useChannelEvaluations,
   useDataset,
@@ -206,7 +207,7 @@ export function DigitalPage({
               `<td style="text-align:center;color:${rangeColor}">${fmtN(r.notes[n] || 0)}</td>`,
           )
           .join("");
-        return `<tr><td>${escapeHtml(r.service ?? "—")}</td>${orgTd}<td>${fmtN(r.total)}</td>${noteTds}<td style="color:${rangeColor};font-weight:600">${fmtN(totalV)}</td><td style="color:${rangeColor}">${pct.toFixed(2)}%</td><td>${r.ch.total ? formatNps(r.ch.nps) : "—"}</td><td>${r.sv.total ? formatNps(r.sv.nps) : "—"}</td><td><strong>${r.gen.total ? formatNps(r.gen.nps) : "—"}</strong></td></tr>`;
+        return `<tr><td>${escapeHtml(r.service ?? "—")}</td>${orgTd}<td>${fmtN(r.total)}</td>${noteTds}<td style="color:${rangeColor};font-weight:600">${fmtN(totalV)}</td><td style="color:${rangeColor}">${fmtPct(pct)}</td><td>${r.ch.total ? formatNps(r.ch.nps) : "—"}</td><td>${r.sv.total ? formatNps(r.sv.nps) : "—"}</td><td><strong>${r.gen.total ? formatNps(r.gen.nps) : "—"}</strong></td></tr>`;
       })
       .join("");
     const html = `<!doctype html><html><head><meta charset="utf-8"><title>${escapeHtml(title)} — Tabela de serviços</title>
@@ -244,7 +245,7 @@ export function DigitalPage({
         description="Avaliações do canal digital e dos serviços prestados."
       />
 
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-6">
         <KpiCard
           label="Total de avaliações"
           value={evals.length.toLocaleString("pt-BR")}
@@ -266,7 +267,6 @@ export function DigitalPage({
           }
           hint="Avaliações ÷ acessos/serviços"
           icon={Target}
-          tone="warning"
         />
         <KpiCard label="Aval. canal" value={npsCh.total.toLocaleString("pt-BR")} icon={Star} />
         <KpiCard label="Aval. serviço" value={npsServ.total.toLocaleString("pt-BR")} icon={Award} />
@@ -287,27 +287,31 @@ export function DigitalPage({
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
         <KpiCard
           label="Serviço mais avaliado"
-          value={<span className="text-base">{top?.service ?? "—"}</span>}
+          valueKind="text"
+          value={top?.service ?? "—"}
           hint={top ? `${top.total} avaliações` : ""}
           icon={Boxes}
         />
         <KpiCard
           label="Serviço com melhor NPS"
-          value={<span className="text-base">{bestServ?.service ?? "—"}</span>}
+          valueKind="text"
+          value={bestServ?.service ?? "—"}
           hint={bestServ ? formatNps(bestServ.gen.nps) : ""}
           icon={Award}
           tone="success"
         />
         <KpiCard
           label="Serviço com pior NPS"
-          value={<span className="text-base">{worstServ?.service ?? "—"}</span>}
+          valueKind="text"
+          value={worstServ?.service ?? "—"}
           hint={worstServ ? formatNps(worstServ.gen.nps) : ""}
           icon={AlertTriangle}
           tone="danger"
         />
         <KpiCard
           label="Principal destaque"
-          value={<span className="text-base">{chHigh[0]?.label ?? svHigh[0]?.label ?? "—"}</span>}
+          valueKind="text"
+          value={chHigh[0]?.label ?? svHigh[0]?.label ?? "—"}
           icon={Sparkles}
           tone="gold"
         />
@@ -615,7 +619,7 @@ export function DigitalPage({
                         <td className={`py-2.5 pr-3 font-semibold ${cls}`}>
                           {totalV.toLocaleString("pt-BR")}
                         </td>
-                        <td className={`py-2.5 pr-3 ${cls}`}>{pct.toFixed(2)}%</td>
+                        <td className={`py-2.5 pr-3 ${cls}`}>{fmtPct(pct)}</td>
                         <td className="py-2.5 pr-3">{r.ch.total ? formatNps(r.ch.nps) : "—"}</td>
                         <td className="py-2.5 pr-3">{r.sv.total ? formatNps(r.sv.nps) : "—"}</td>
                         <td className="py-2.5 pr-3 font-semibold">

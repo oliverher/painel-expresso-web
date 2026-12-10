@@ -1,4 +1,6 @@
 import { useMemo, useState } from "react";
+import { fmtPct } from "@/lib/expresso/format";
+import { formatNps } from "@/lib/expresso/nps";
 import {
   ResponsiveContainer,
   ComposedChart,
@@ -25,8 +27,8 @@ const FAIXA = {
 };
 
 const nf = (n: number) => n.toLocaleString("pt-BR");
-const pf = (n: number) => `${n.toFixed(2)}%`;
-const npsF = (n: number) => `${n >= 0 ? "+" : ""}${n.toFixed(2)}`;
+const pf = (n: number) => `${fmtPct(n)}`;
+const npsF = (n: number) => formatNps(n);
 
 /** Uma linha mensal (ou de unidade) consolidada — mesma fonte de dados da tabela. */
 export interface ChartRow {
@@ -183,7 +185,7 @@ export function ParticipationChart({
               yAxisId="right"
               orientation="right"
               {...axisProps}
-              tickFormatter={(v: number) => `${v.toFixed(2)}%`}
+              tickFormatter={(v: number) => `${fmtPct(v)}`}
               width={62}
             />
             <Tooltip

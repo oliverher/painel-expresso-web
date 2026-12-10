@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { fmtPct } from "@/lib/expresso/format";
 import {
   useChannelEvaluations,
   npsFromEvals,
@@ -206,7 +207,7 @@ export function PresencialPage({
         const totalV = rangeScores.reduce((s, n) => s + u.scoreCounts[n], 0);
         const p = u.total > 0 ? (totalV / u.total) * 100 : 0;
         const scoreCells = rangeScores.map((n) => `<td>${fmtN(u.scoreCounts[n])}</td>`).join("");
-        return `<tr><td>${escapeHtml(u.unit ?? "—")}</td><td>${avalCell}</td>${scoreCells}<td style="color:${color};font-weight:600">${fmtN(totalV)}</td><td style="color:${color}">${p.toFixed(2)}%</td></tr>`;
+        return `<tr><td>${escapeHtml(u.unit ?? "—")}</td><td>${avalCell}</td>${scoreCells}<td style="color:${color};font-weight:600">${fmtN(totalV)}</td><td style="color:${color}">${fmtPct(p)}</td></tr>`;
       })
       .join("");
     let totalRowHtml = "";
@@ -238,7 +239,7 @@ export function PresencialPage({
         const totalV = perScoreTotals.reduce((a, b) => a + b, 0);
         const p = totalAval > 0 ? (totalV / totalAval) * 100 : 0;
         const cells = perScoreTotals.map((t) => `<td>${fmtN(t)}</td>`).join("");
-        totalRowHtml = `<tr style="border-top:2px solid #0f4c3a;background:#f5f5f5;font-weight:600"><td>TOTAL / CONSOLIDADO</td><td>${fmtN(totalAval)}</td>${cells}<td style="color:${color}">${fmtN(totalV)}</td><td style="color:${color}">${p.toFixed(2)}%</td></tr>`;
+        totalRowHtml = `<tr style="border-top:2px solid #0f4c3a;background:#f5f5f5;font-weight:600"><td>TOTAL / CONSOLIDADO</td><td>${fmtN(totalAval)}</td>${cells}<td style="color:${color}">${fmtN(totalV)}</td><td style="color:${color}">${fmtPct(p)}</td></tr>`;
       }
     }
 
@@ -266,7 +267,7 @@ export function PresencialPage({
         description="Avaliações presenciais do atendimento e do serviço prestado."
       />
 
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-6">
         <KpiCard
           label="Total de avaliações"
           value={evals.length.toLocaleString("pt-BR")}
@@ -288,7 +289,6 @@ export function PresencialPage({
           }
           hint="Avaliações ÷ atendimentos"
           icon={Target}
-          tone="warning"
         />
         <KpiCard
           label="Aval. de atendimento"
@@ -317,7 +317,8 @@ export function PresencialPage({
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
         <KpiCard
           label="Unidade com maior NPS"
-          value={<span className="text-base">{bestUnit?.unit ?? "—"}</span>}
+          valueKind="text"
+          value={bestUnit?.unit ?? "—"}
           hint={bestUnit ? `${formatNps(bestUnit.gen.nps)} · ${bestUnit.total} aval.` : ""}
           icon={Award}
           tone="success"
@@ -343,7 +344,8 @@ export function PresencialPage({
         />
         <KpiCard
           label="Unidade mais avaliada"
-          value={<span className="text-base">{topUnit?.unit ?? "—"}</span>}
+          valueKind="text"
+          value={topUnit?.unit ?? "—"}
           hint={topUnit ? `${topUnit.total} avaliações` : ""}
           icon={Building2}
         />
@@ -689,7 +691,7 @@ export function PresencialPage({
                         <td className={`py-2.5 pr-3 font-semibold ${cls}`}>
                           {totalV.toLocaleString("pt-BR")}
                         </td>
-                        <td className={`py-2.5 pr-3 ${cls}`}>{p.toFixed(2)}%</td>
+                        <td className={`py-2.5 pr-3 ${cls}`}>{fmtPct(p)}</td>
                       </>
                     )}
                   </tr>
@@ -769,7 +771,7 @@ export function PresencialPage({
                         </td>
                       ))}
                       <td className={`py-2.5 pr-3 ${cls}`}>{totalV.toLocaleString("pt-BR")}</td>
-                      <td className={`py-2.5 pr-3 ${cls}`}>{pct.toFixed(2)}%</td>
+                      <td className={`py-2.5 pr-3 ${cls}`}>{fmtPct(pct)}</td>
                     </tr>
                   );
                 })()}

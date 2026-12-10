@@ -103,3 +103,33 @@ export function MonthProvider({ children }: { children: ReactNode }) {
 export function useMonth() {
   return useContext(Ctx);
 }
+
+/**
+ * Período imediatamente anterior ao filtro atual, para comparar indicadores.
+ * - mês único  -> o mês anterior que tenha dados;
+ * - intervalo  -> os N meses (com dados) imediatamente antes do início, N = tamanho do intervalo;
+ * - "todos"/seleção livre -> sem comparação (null).
+ * `available` = meses com dados.
+ */
+export function previousPeriod(
+  f: MonthFilter,
+  available: number[],
+): { filter: MonthFilter; label: string } | null {
+  const asc = [...available].sort((a, b) => a - b);
+  if (typeof f === "number") {
+    const prev = [...asc].reverse().find((m) => m < f);
+    return prev != null ? { filter: prev, label: "vs. mês anterior" } : null;
+  }
+  if (f !== "all" && f.kind === "range") {
+    const lo = Math.min(f.from, f.to);
+    const hi = Math.max(f.from, f.to);
+    const inRange = asc.filter((m) => m >= lo && m <= hi);
+    if (!inRange.length) return null;
+    const before = asc.filter((m) => m < lo);
+    const months = before.slice(Math.max(0, before.length - inRange.length));
+    return months.length === inRange.length
+      ? { filter: { kind: "multi", months }, label: "vs. período anterior" }
+      : null;
+  }
+  return null;
+}

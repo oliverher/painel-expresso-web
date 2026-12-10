@@ -18,7 +18,9 @@ export function Section({
   className?: string;
 }) {
   return (
-    <section className={cn("rounded-2xl border border-border bg-card p-5 shadow-sm", className)}>
+    <section
+      className={cn("rounded-2xl border border-border-strong bg-card p-5 shadow-sm", className)}
+    >
       <header className="mb-4 flex flex-wrap items-end justify-between gap-3">
         <div>
           <h3 className="font-display text-base font-bold text-primary-dark">{title}</h3>
@@ -70,7 +72,7 @@ export function LoadingState() {
 
   return (
     <div className="space-y-6" aria-busy="true" aria-live="polite">
-      <div className="flex items-center gap-3 rounded-2xl border border-border bg-card p-5 shadow-sm">
+      <div className="flex items-center gap-3 rounded-2xl border border-border-strong bg-card p-5 shadow-sm">
         <Loader2 className="h-5 w-5 animate-spin text-primary" />
         <div className="flex-1">
           <p className="text-sm font-medium text-foreground transition-opacity duration-500">
@@ -82,9 +84,9 @@ export function LoadingState() {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {Array.from({ length: 5 }).map((_, i) => (
-          <Skeleton key={i} className="h-24 rounded-2xl" />
+          <Skeleton key={i} className="h-36 rounded-2xl" />
         ))}
       </div>
 

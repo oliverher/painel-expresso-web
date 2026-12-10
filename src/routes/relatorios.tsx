@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { fmtPct } from "@/lib/expresso/format";
 import { useDataset } from "@/lib/expresso/store";
 import { Section, PageHeader, LoadingState } from "@/components/expresso/Section";
 import { useMemo, useState } from "react";
@@ -509,9 +510,9 @@ function ChannelMonthlyReport({
                     <Td align="right">{r.svc.total ? formatNps(r.svc.nps) : "—"}</Td>
                     <Td align="right">{r.ger.total ? formatNps(r.ger.nps) : "—"}</Td>
                     <Td>{r.ger.total ? ZONE_LABEL[r.ger.zone] : "—"}</Td>
-                    <Td align="right">{r.ger.total ? `${r.ger.promoterPct.toFixed(2)}%` : "—"}</Td>
-                    <Td align="right">{r.ger.total ? `${r.ger.neutralPct.toFixed(2)}%` : "—"}</Td>
-                    <Td align="right">{r.ger.total ? `${r.ger.detractorPct.toFixed(2)}%` : "—"}</Td>
+                    <Td align="right">{r.ger.total ? `${fmtPct(r.ger.promoterPct)}` : "—"}</Td>
+                    <Td align="right">{r.ger.total ? `${fmtPct(r.ger.neutralPct)}` : "—"}</Td>
+                    <Td align="right">{r.ger.total ? `${fmtPct(r.ger.detractorPct)}` : "—"}</Td>
                   </tr>
                 );
               })}
@@ -695,9 +696,9 @@ function UnitReport({
                   <Td align="right">{r.svc.total ? formatNps(r.svc.nps) : "—"}</Td>
                   <Td align="right">{r.ger.total ? formatNps(r.ger.nps) : "—"}</Td>
                   <Td>{r.ger.total ? ZONE_LABEL[r.ger.zone] : "—"}</Td>
-                  <Td align="right">{r.ger.total ? `${r.ger.promoterPct.toFixed(2)}%` : "—"}</Td>
-                  <Td align="right">{r.ger.total ? `${r.ger.neutralPct.toFixed(2)}%` : "—"}</Td>
-                  <Td align="right">{r.ger.total ? `${r.ger.detractorPct.toFixed(2)}%` : "—"}</Td>
+                  <Td align="right">{r.ger.total ? `${fmtPct(r.ger.promoterPct)}` : "—"}</Td>
+                  <Td align="right">{r.ger.total ? `${fmtPct(r.ger.neutralPct)}` : "—"}</Td>
+                  <Td align="right">{r.ger.total ? `${fmtPct(r.ger.detractorPct)}` : "—"}</Td>
                 </tr>
               ))}
             </tbody>
@@ -711,13 +712,11 @@ function UnitReport({
                 <Td align="right">{totals.ger.total ? formatNps(totals.ger.nps) : "—"}</Td>
                 <Td>{totals.ger.total ? ZONE_LABEL[totals.ger.zone] : "—"}</Td>
                 <Td align="right">
-                  {totals.ger.total ? `${totals.ger.promoterPct.toFixed(2)}%` : "—"}
+                  {totals.ger.total ? `${fmtPct(totals.ger.promoterPct)}` : "—"}
                 </Td>
+                <Td align="right">{totals.ger.total ? `${fmtPct(totals.ger.neutralPct)}` : "—"}</Td>
                 <Td align="right">
-                  {totals.ger.total ? `${totals.ger.neutralPct.toFixed(2)}%` : "—"}
-                </Td>
-                <Td align="right">
-                  {totals.ger.total ? `${totals.ger.detractorPct.toFixed(2)}%` : "—"}
+                  {totals.ger.total ? `${fmtPct(totals.ger.detractorPct)}` : "—"}
                 </Td>
               </tr>
             </tfoot>
