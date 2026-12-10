@@ -280,7 +280,10 @@ async function loadOne(
     const buf = await res.arrayBuffer();
     const wb = XLSX.read(buf, { type: "array", cellDates: true });
     const sheetNames = wb.SheetNames;
-    const currentRules = url === octoberWorkbook.url || url === novemberWorkbook.url;
+    const currentRules =
+      url === octoberWorkbook.url ||
+      url === novemberWorkbook.url ||
+      /painel-(out|nov|dez)2026\.xlsx$/.test(url);
     const find = (re: RegExp) => sheetNames.find((n) => re.test(n));
     const evaluations: Evaluation[] = [];
     const rawCounts: Record<Channel, number> = {

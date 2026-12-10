@@ -36,3 +36,6 @@ dist-ssr
 
 .vercel
 .env*
+
+# Planilhas-fonte novas (exportações brutas com IP e comentários) ficam só na máquina local
+data-src/*.xlsx
