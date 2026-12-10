@@ -2,7 +2,9 @@ import { createFileRoute } from "@tanstack/react-router";
 import { PageHeader } from "@/components/expresso/Section";
 import { Button } from "@/components/ui/button";
 import { Download, ExternalLink } from "lucide-react";
-import pdfAsset from "@/assets/metodologia.pdf.asset.json";
+
+// PDF servido pelo próprio site (public/metodologia).
+const METODOLOGIA_PDF = "/metodologia/Metodologia_de_Avaliacao_do_EXPRESSO.pdf";
 
 export const Route = createFileRoute("/metodologia")({
   head: () => ({
@@ -27,7 +29,7 @@ export const Route = createFileRoute("/metodologia")({
 });
 
 function MetodologiaPage() {
-  const url = pdfAsset.url;
+  const url = METODOLOGIA_PDF;
   return (
     <div className="space-y-4">
       <div className="flex flex-wrap items-end justify-between gap-3">
