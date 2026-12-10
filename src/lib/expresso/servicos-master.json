@@ -1,0 +1,4736 @@
+[
+  {
+    "id": "637",
+    "nome": "Emitir Certificado Fitossanitário de Origem",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "639",
+    "nome": "Cadastrar / Recadastrar empresas para prestação de serviços de fretamento",
+    "orgao": "Agência Goiana de Regulação, Controle e Fiscalização de Serviços Públicos",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "376",
+    "nome": "Publicar no Diário Oficial do Estado de Goiás",
+    "orgao": "Agência Brasil Central",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1173",
+    "nome": "Transferir Propriedade de Veículo de Forma Digital",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "470",
+    "nome": "Requerer Bolsa de Pesquisa e Desenvolvimento (No País) - FAPEG",
+    "orgao": "Fundação de Amparo à Pesquisa do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "474",
+    "nome": "Obter Acesso à informação",
+    "orgao": "Controladoria-Geral do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "475",
+    "nome": "Requerer Bolsa de Pesquisa e Desenvolvimento (No Exterior) - FAPEG",
+    "orgao": "Fundação de Amparo à Pesquisa do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "692",
+    "nome": "Obter o Certificado de destruição de restos culturais do algodão",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "569",
+    "nome": "Solicitar credenciamento de Empresas",
+    "orgao": "Corpo de Bombeiros Militar",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "617",
+    "nome": "Obter cópias de documentos e processos",
+    "orgao": "Secretaria de Estado da Casa Civil",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "645",
+    "nome": "Solicitar licenças para prestação de serviços de fretamento",
+    "orgao": "Agência Goiana de Regulação, Controle e Fiscalização de Serviços Públicos",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "694",
+    "nome": "Entrar com recurso contra a suspensão da CNH",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "704",
+    "nome": "Solicitar cadastro como veterinário habilitado para colheita de amostras para diagnóstico laboratorial de AIE e Mormo",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "705",
+    "nome": "Habilitar para realizar exames de brucelose e tuberculose - PNCEBT/GO",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2057",
+    "nome": "Solicitar Certidão de Existência ou Participação de empresas em Nome de Pessoas Físicas",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "701",
+    "nome": "Solicitar cadastro como médico veterinário no PECEBT para realização de vacinação contra brucelose.",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "647",
+    "nome": "Baixar cadastro de empresas autorizatárias",
+    "orgao": "Agência Goiana de Regulação, Controle e Fiscalização de Serviços Públicos",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "550",
+    "nome": "Efetuar cadastro obrigatório para culturas anuais",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "633",
+    "nome": "Pesquisar Legislação Estadual",
+    "orgao": "Secretaria de Estado da Casa Civil",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "655",
+    "nome": "Baixar cadastro de veículos de empresas autorizatárias",
+    "orgao": "Agência Goiana de Regulação, Controle e Fiscalização de Serviços Públicos",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "652",
+    "nome": "Emitir Guia de Trânsito Animal",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "568",
+    "nome": "Solicitar Declaração de Dados Cadastrais - AGRODEFESA",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "653",
+    "nome": "Emitir Certificado Fitossanitário de Origem Consolidado",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "227",
+    "nome": "Obter Autorização de Trânsito de Vegetais",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "228",
+    "nome": "Obter Autorização para Aquisição de Mudas (material propagativo)",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "267",
+    "nome": "Solicitar Exclusão do Ipasgo Saúde",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "268",
+    "nome": "Solicitar Desistência de Exclusão",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "317",
+    "nome": "Desistir de Categoria A ou B da Primeira Habilitação",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "272",
+    "nome": "Atualizar Cadastro de Empresas no Banco de Dados da JUCEG",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "274",
+    "nome": "Emitir segunda via de Cartão",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "357",
+    "nome": "Emitir Histórico Acadêmico",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2677",
+    "nome": "Consultar Débitos Tributários por CNPJ",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "326",
+    "nome": "Obter Certidão de Acidente de Trânsito Estadual",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "328",
+    "nome": "Obter certidão de prontuário da CNH para emprego, seguro ou aposentadoria",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2577",
+    "nome": "Realizar Prova de Legislação de Trânsito - À Distância",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "243",
+    "nome": "Fazer Curso de Reciclagem DETRAN - Online",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "335",
+    "nome": "Alterar endereço dos veículos dentro do mesmo Município",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "337",
+    "nome": "Obter o Certificado de Registro e Licenciamento de Veículo (CRLV-e)",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "554",
+    "nome": "Solicitar inspeção de Funcionamento",
+    "orgao": "Corpo de Bombeiros Militar",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "911",
+    "nome": "Solicitar Boletim Escolar da Rede Estadual de Educação",
+    "orgao": "Secretaria de Estado da Educação",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "942",
+    "nome": "Emitir segunda via da fatura de água e/ou esgoto",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "632",
+    "nome": "Protocolar documentos relativos à competência da Secretaria de Estado da Casa Civil",
+    "orgao": "Secretaria de Estado da Casa Civil",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "949",
+    "nome": "Solicitar Autorização para Uso da Faixa de Domínio",
+    "orgao": "Agência Goiana de Infraestrutura e Transportes",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "950",
+    "nome": "Solicitar Autorização Especial Trânsito",
+    "orgao": "Agência Goiana de Infraestrutura e Transportes",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "866",
+    "nome": "Consultar Guia de Qualificação de Indicadores da Saúde em Goiás",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "977",
+    "nome": "Solicitar entrega da fatura em endereço alternativo",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1012",
+    "nome": "Emitir Certidão Negativa de Débito de água e/ou esgoto",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1013",
+    "nome": "Emitir declaração de quitação anual de débitos de água e/ou esgoto",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "924",
+    "nome": "Renovar Matrícula na Rede Estadual de Educação",
+    "orgao": "Secretaria de Estado da Educação",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "946",
+    "nome": "Emitir Certidão Negativa de Débitos - Secretaria da Economia de Goiás",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "964",
+    "nome": "Obter Fiscalização Ambiental",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "981",
+    "nome": "Obter a Concessão do ICMS Ecológico",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1007",
+    "nome": "Solicitar aferição de hidrômetro",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "807",
+    "nome": "Cadastrar uma manifestação na Ouvidoria Geral do SUS",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2397",
+    "nome": "Solicitar retificação de decreto de nomeação em cargo em comissão",
+    "orgao": "Secretaria de Estado da Casa Civil",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "996",
+    "nome": "Obter o Registro de Comunicados de Exploração da Reserva Legal para Uso Interno",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "994",
+    "nome": "Obter o Termo de Compromisso de Compensação Ambiental",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "995",
+    "nome": "Obter a Análise do Cadastro Ambiental Rural",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "984",
+    "nome": "Obter Autorização para Uso de Imagem em Unidade de Conservação",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "889",
+    "nome": "Consultar Extrato Financeiro",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "64",
+    "nome": "Solicitar Revisão de Exigências na JUCEG",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "66",
+    "nome": "Arquivar Processos de Cooperativas",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "216",
+    "nome": "Gerar ficha catalográfica",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "217",
+    "nome": "Reservar material da biblioteca",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "219",
+    "nome": "Renovar de forma online o empréstimo de material da biblioteca",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "95",
+    "nome": "Obter Atestado de Antecedentes Criminais Online",
+    "orgao": "Delegacia Geral da Polícia Civil do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "21",
+    "nome": "Requerer Auxílio a Projeto de Pesquisa Científica - FAPEG",
+    "orgao": "Fundação de Amparo à Pesquisa do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "67",
+    "nome": "Arquivar Alteração de Natureza Jurídica - JUCEG",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "68",
+    "nome": "Arquivar Processos de Consórcios e Grupo de Sociedades",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "101",
+    "nome": "Registrar Ocorrência na Delegacia Virtual",
+    "orgao": "Delegacia Geral da Polícia Civil do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "104",
+    "nome": "Arquivar Processos de Empresário Individual",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "51",
+    "nome": "Solicitar Certidão Específica de Livros Autenticados pela JUCEG",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "52",
+    "nome": "Solicitar Certidão Simplificada de Empresas",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "8",
+    "nome": "Atualizar cadastro de fornecedores do Estado - COMPRASNET",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "142",
+    "nome": "Obter a Permissão de Trânsito de Vegetais",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1318",
+    "nome": "Abrir Processo Digital no DETRAN",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "12",
+    "nome": "Obter esclarecimento sobre Edital de Licitação",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "56",
+    "nome": "Registrar Fusão de Empresas - JUCEG",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "18",
+    "nome": "Receber Honorários Dativos",
+    "orgao": "Secretaria de Estado de Relações Institucionais",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "57",
+    "nome": "Registrar Incorporação de Empresas - JUCEG",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "22",
+    "nome": "Requerer Bolsa de Formação - FAPEG",
+    "orgao": "Fundação de Amparo à Pesquisa do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "23",
+    "nome": "Requerer Auxílio à Inovação - FAPEG",
+    "orgao": "Fundação de Amparo à Pesquisa do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "60",
+    "nome": "Solicitar Informações Cadastrais de Empresas - JUCEG",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "62",
+    "nome": "Solicitar Restituição de Taxas – JUCEG",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "30",
+    "nome": "Consultar acervo das Bibliotecas",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "137",
+    "nome": "Visitar Preso",
+    "orgao": "Diretoria Geral de Polícia Penal",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "70",
+    "nome": "Arquivar Processos de Sociedades Empresárias, Exceto as por Ações",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "71",
+    "nome": "Arquivar Processos de Sociedades por Ações (abertas, fechadas, mistas e públicas)",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1819",
+    "nome": "Emitir Laudo da Junta Médica - DETRAN",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "45",
+    "nome": "Arquivar Documentos de Interesse Sem Alteração de Cadastro da Empresa",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "46",
+    "nome": "Atualizar Cadastro de Micro Empreendedor Individual - MEI",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "47",
+    "nome": "Solicitar Autenticação de Livros Digitais Contábeis ou Societários",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "48",
+    "nome": "Solicitar Certidão Específica a Definir Relato - JUCEG",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "49",
+    "nome": "Solicitar Certidão Específica de Existência de Empresa Registrada na JUCEG (histórico de ato arquivado)",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "50",
+    "nome": "Solicitar Certidão de Inteiro Teor - JUCEG (Cópia de Documentos)",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1977",
+    "nome": "Atualizar Dados no Sistema de Fornecedores do Estado - SISLOG",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1224",
+    "nome": "Obter Autorização de Queima Controlada.",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1117",
+    "nome": "Realizar licenciamento Anual de Eventos Pecuários",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1121",
+    "nome": "Registrar Denúncia",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1126",
+    "nome": "Registrar Rotulagem de Produtos de Origem Animal",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1169",
+    "nome": "Solicitar Protocolos e Serviços",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1170",
+    "nome": "Consultar Débitos Tributários por CPF",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1190",
+    "nome": "Obter Validação da Licença de Pesca",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1163",
+    "nome": "Solicitar bloqueio de telemarketing junto ao Procon",
+    "orgao": "Secretaria de Estado da Segurança Pública",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1153",
+    "nome": "Solicitar Declaração de Matrícula",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1154",
+    "nome": "Consultar Desempenho Acadêmico",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1209",
+    "nome": "Obter Vistas de Processo Digital",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1191",
+    "nome": "Consultar Edital de Notificações do DETRAN",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2437",
+    "nome": "Regularizar Dívida Ativa Junto ao DETRAN",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2077",
+    "nome": "Validar Certidão Negativa de Débitos – Secretaria da Economia de Goiás",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1238",
+    "nome": "Solicitar Fatura Digital de Água",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1192",
+    "nome": "Consultar Empresas Credenciadas para Parcelar Débitos do Veículo",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2517",
+    "nome": "Cadastrar Usuário Externo no SEI (Sistema Eletrônico de Informações)",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2537",
+    "nome": "Realizar Denúncia de Assédio na Ouvidoria da Mulher Servidora",
+    "orgao": "Controladoria-Geral do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1267",
+    "nome": "Obter Informações de Destinos Turísticos",
+    "orgao": "Agência Estadual de Turismo",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1138",
+    "nome": "Consultar Veículo - IPVA, Multas e CRLV",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1155",
+    "nome": "Consultar Frequência",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1157",
+    "nome": "Emitir Documento para Pagamento de Parcela de Débitos Tributários",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1158",
+    "nome": "Consultar Minhas Notas Fiscais Eletrônicas",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1115",
+    "nome": "Solicitar o Lançamento do Certificado de Higienização de Caixas Plásticas",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1165",
+    "nome": "Consultar Dados Socioeconômicos de Goiás",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1167",
+    "nome": "Consultar Boletim de Ocorrência (Polícia, Bombeiros e Delegacia Virtual)",
+    "orgao": "Secretaria de Estado da Segurança Pública",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1168",
+    "nome": "Consultar Autenticidade do Boletim de Ocorrências - Delegacia Virtual",
+    "orgao": "Delegacia Geral da Polícia Civil do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1018",
+    "nome": "Solicitar Declaração de Uso de manancial",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1697",
+    "nome": "Impugnar Edital de Licitação",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1268",
+    "nome": "Obter informações de atrativos turísticos",
+    "orgao": "Agência Estadual de Turismo",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1159",
+    "nome": "Consultar Lista de Parcelamentos de Débitos Tributários por CPF",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1160",
+    "nome": "Consultar Nota Fiscal Eletrônica pela Chave de Acesso",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1161",
+    "nome": "Emitir Certidão de Localização de Bens Imóveis Versão Simplificada (LDA)",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1116",
+    "nome": "Credenciar Eventos Pecuários",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1214",
+    "nome": "Obter Direito de Uso de Recursos Hídricos",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1216",
+    "nome": "Obter Serviços para o Sistema DOF (Documento de Origem Florestal)",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "375",
+    "nome": "Consultar Diário Oficial do Estado de Goiás",
+    "orgao": "Agência Brasil Central",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "894",
+    "nome": "Alterar Padrão de Acomodação",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "895",
+    "nome": "Agendar Consulta Médica",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "535",
+    "nome": "Requerer Auxílio à Participação em Evento de CT&I - FAPEG",
+    "orgao": "Fundação de Amparo à Pesquisa do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "446",
+    "nome": "Obter Dados Sobre o Agronegócio - Agro em Dados",
+    "orgao": "Secretaria de Estado de Agricultura, Pecuária e Abastecimento",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "536",
+    "nome": "Requerer Auxílio à Realização de Evento de CT&I - FAPEG",
+    "orgao": "Fundação de Amparo à Pesquisa do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "991",
+    "nome": "Obter Cadastro Estadual de Unidades de Conservação",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "902",
+    "nome": "Consultar Empresas Autorizadas a Fabricar Placas de Veículos",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "903",
+    "nome": "Consultar Autenticidade e Validade de Certidão do DETRAN",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "525",
+    "nome": "Solicitar cálculo junto ao PROCON",
+    "orgao": "Secretaria de Estado da Segurança Pública",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1537",
+    "nome": "Consultar Termo de Credenciamento da Receita Estadual de Goiás",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "380",
+    "nome": "Renovar matrícula on-line - UEG",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "544",
+    "nome": "Solicitar análise de projetos de segurança contra incêndio e pânico das edificações",
+    "orgao": "Corpo de Bombeiros Militar",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "457",
+    "nome": "Solicitar Bolsa Pró-atleta",
+    "orgao": "Secretaria de Estado do Esporte e Lazer",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "545",
+    "nome": "Emitir Declaração do CADIN Estadual",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "489",
+    "nome": "Requerer Bolsa de Pesquisa e Extensão - FAPEG",
+    "orgao": "Fundação de Amparo à Pesquisa do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "985",
+    "nome": "Obter Autorização para Uso de Espaço em Unidade de Conservação",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "527",
+    "nome": "Tirar dúvidas junto ao PROCON",
+    "orgao": "Secretaria de Estado da Segurança Pública",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "528",
+    "nome": "Solicitar Fiscalização pelo PROCON",
+    "orgao": "Secretaria de Estado da Segurança Pública",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1957",
+    "nome": "Cadastrar Dados no Sistema de Fornecedores do Estado - SISLOG",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "890",
+    "nome": "Consultar Declaração de Imposto de Renda",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "479",
+    "nome": "Incluir e Emitir certificado para prestadores de serviços turísticos",
+    "orgao": "Agência Estadual de Turismo",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "413",
+    "nome": "Obter habilitação no Sistema de Certificação Fitossanitária de Origem",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2417",
+    "nome": "Obter acesso externo (vista) a processos e documentos",
+    "orgao": "Secretaria de Estado da Casa Civil",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "892",
+    "nome": "Emitir Relatório de Informação Cadastral",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "434",
+    "nome": "Obter Declaração de Vínculo Funcional com a Administração Pública Estadual",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "364",
+    "nome": "Solicitar transferência de propriedade do veículo",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "893",
+    "nome": "Solicitar Acordo e Parcelamento",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "482",
+    "nome": "Consultar pesquisas de demandas turísticas, censitárias e outras já realizadas",
+    "orgao": "Agência Estadual de Turismo",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "463",
+    "nome": "Requerer Bolsa de Fomento Tecnológico e Extensão Inovadora - FAPEG",
+    "orgao": "Fundação de Amparo à Pesquisa do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "438",
+    "nome": "Cadastrar Interessado - FAPEG",
+    "orgao": "Fundação de Amparo à Pesquisa do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "988",
+    "nome": "Obter o Cadastro de Segurança de Barragens",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1542",
+    "nome": "Registrar Reclamação Online no PROCON",
+    "orgao": "Secretaria de Estado da Segurança Pública",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2177",
+    "nome": "Consultar Calendário de Provas (Bancas) do DETRAN",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1818",
+    "nome": "Consultar Resultado da Prova de Legislação de Trânsito",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2",
+    "nome": "Registrar Manifestação ou Pedido de Acesso à Informação na Ouvidoria",
+    "orgao": "Controladoria-Geral do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2118",
+    "nome": "Solicitar Certidão Específica da Linha do Tempo do Quadro de Sócios e Administradores - JUCEG",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1738",
+    "nome": "Consultar contratações no SISLOG",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1171",
+    "nome": "Reclamar Falta de Água",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1737",
+    "nome": "Consultar Lista de Comunidades Terapêuticas",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "619",
+    "nome": "Solicitar qualificação como Organização Social",
+    "orgao": "Secretaria de Estado da Casa Civil",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "609",
+    "nome": "Emitir Termo de Transferência Animal",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2117",
+    "nome": "Solicitar Certidão Específica de Ônus - JUCEG",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2657",
+    "nome": "Consultar Situação da Declaração do ITCD",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1093",
+    "nome": "Consultar Processo Detran (Protocolo)",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1541",
+    "nome": "Solicitar liberação de produtos importados",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1118",
+    "nome": "Abrir Ciclos de Eventos Pecuários",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2497",
+    "nome": "Enviar Relatório Mensal de Monitoramento dos Indicadores das Instituições de Longa Permanência para Idosos (ILPI)",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1540",
+    "nome": "Solicitar Regularização de Substituição Tributária ou Isenção",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1233",
+    "nome": "Registrar Reclamação, Denúncia ou Sugestão",
+    "orgao": "Agência Goiana de Regulação, Controle e Fiscalização de Serviços Públicos",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1203",
+    "nome": "Agendar serviços - Agendamento Goiás (AGO)",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1342",
+    "nome": "Solicitar Tratamento de Dados Pessoais - LGPD",
+    "orgao": "Controladoria-Geral do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1205",
+    "nome": "Consultar boletim de pacientes internados nas unidades de saúde da rede estadual",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1144",
+    "nome": "Obter Licença de Pesca",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1145",
+    "nome": "Consultar Cadastro Estadual de Unidades de Conservação - CEUC",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1259",
+    "nome": "Solicitar Transferência Escolar na Rede Estadual",
+    "orgao": "Secretaria de Estado da Educação",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "744",
+    "nome": "Recadastrar Aposentado, Militar Inativo e Pensionista pelo Expresso",
+    "orgao": "Goiás Previdência",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1193",
+    "nome": "Agendar Prova Prática de Direção",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1837",
+    "nome": "Emitir Taxa de Reteste para Exame de Legislação de Trânsito e Prático de Direção",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2237",
+    "nome": "Consultar Valor de Imóvel com Base na Tabela FIPE para Cálculo do ITCD",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2857",
+    "nome": "Solicitar Cadastro de Substituto Tributário em Goiás",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1201",
+    "nome": "Solicitar Intenção de Venda de Veículo",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1198",
+    "nome": "Solicitar Passaporte Equestre",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1156",
+    "nome": "Consultar Desconto no IPVA pela Nota Fiscal Goiana",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "739",
+    "nome": "Declarar Rebanho",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1328",
+    "nome": "Solicitar Abertura de Empresa",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1397",
+    "nome": "Consultar Termo de Credenciamento de Frete - Economia",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2658",
+    "nome": "Consultar Calendário de IPVA e Valor Venal de Veículos",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2357",
+    "nome": "Solicitar Transação Tributária - QUITA GOIÁS",
+    "orgao": "Procuradoria-Geral do Estado",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1477",
+    "nome": "Solicitar Cadastro de Propriedades Rurais",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1098",
+    "nome": "Consultar Vínculos ou Participações em Empresas",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1099",
+    "nome": "Alterar Dados Cadastrais de Empresários e Sócios - JUCEG",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1100",
+    "nome": "Solicitar Proteção de Nome Empresarial – JUCEG",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1306",
+    "nome": "Consultar Contracheque",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1119",
+    "nome": "Emitir Certidão de Propriedade Veicular",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1329",
+    "nome": "Solicitar Baixa de Empresa",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1014",
+    "nome": "Registrar sugestão, reclamação, denúncias, elogios e acesso à informação.",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1273",
+    "nome": "Solicitar Baixa do Gravame",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1274",
+    "nome": "Consultar Posição na Lista de Espera para Serviços de Saúde Estaduais (SUS)",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1299",
+    "nome": "Consultar Processo no SEI (Sistema Eletrônico de Informações)",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1332",
+    "nome": "Solicitar Recurso de Multa de Trânsito",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1333",
+    "nome": "Consultar Comprovante Anual de Rendimentos para Imposto de Renda",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1577",
+    "nome": "Solicitar Parcelamento Protege – Lei 18.360/2013",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1015",
+    "nome": "Emitir AVTO – Atestado de Viabilidade Técnico Operacional",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1137",
+    "nome": "Consultar Histórico de Consumo de água e/ou esgoto",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1054",
+    "nome": "Solicitar orientação e validação da documentação para a inclusão do município no Mapa do Turismo Brasileiro",
+    "orgao": "Agência Estadual de Turismo",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1307",
+    "nome": "Validar Contracheque",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1308",
+    "nome": "Consultar Ficha Financeira Anual",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1309",
+    "nome": "Consultar Período Aquisitivo de Férias",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1310",
+    "nome": "Consultar Dados Pessoais e Funcionais",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1031",
+    "nome": "Emitir CERTIDÃO NEGATIVA/POSITIVA de Débitos da Dívida Ativa Não Tributária",
+    "orgao": "Procuradoria-Geral do Estado",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1032",
+    "nome": "Validar CERTIDÃO NEGATIVA/POSITIVA de débitos da Dívida Ativa Não Tributária",
+    "orgao": "Procuradoria-Geral do Estado",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1334",
+    "nome": "Solicitar Inclusão, Alteração ou Exclusão de DIVERSOS na Pauta de Valores Referenciais do ICMS",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1311",
+    "nome": "Realizar a assinatura eletrônica de documentos",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1102",
+    "nome": "Consultar Dados da Carteira Nacional de Habilitação - CNH",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1335",
+    "nome": "Cadastrar empresas fornecedoras de mídias na SECOM",
+    "orgao": "Secretaria de Estado da Comunicação",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1129",
+    "nome": "Regularizar Débitos de Veículos",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1302",
+    "nome": "Consultar lista de medicamentos de alto custo, doenças e agravos, e CID (Classificação Internação de Doenças) - CEMAC JB",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1313",
+    "nome": "Consultar Estoque de Medicamentos de Alto Custo - CEMAC JB",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1063",
+    "nome": "Solicitar Matrícula na Rede Estadual de Educação",
+    "orgao": "Secretaria de Estado da Educação",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1314",
+    "nome": "Consultar Prontuário Eletrônico",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1104",
+    "nome": "Consultar Processos de Habilitação (RENACH)",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1135",
+    "nome": "Consultar Cursos ofertados pela UEG",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1096",
+    "nome": "Consultar pessoas desaparecidas",
+    "orgao": "Delegacia Geral da Polícia Civil do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1356",
+    "nome": "Validar Certidão de Localização de Bens Imóveis",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1317",
+    "nome": "Converter Certificado de Registro de Veículo (CRV) físico para CRV-e",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1064",
+    "nome": "Acessar Conteúdos e Atividades On-line - Portal NetEscola",
+    "orgao": "Secretaria de Estado da Educação",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1097",
+    "nome": "Consultar Autenticidade de Antecedente Criminal",
+    "orgao": "Delegacia Geral da Polícia Civil do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2017",
+    "nome": "Solicitar Certidão Específica de Participação Societária de Pessoa Jurídica em Sociedade (exceto S.A e Cooperativas)",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1717",
+    "nome": "Cadastrar e Alterar Comunidade Terapêutica e seus Acolhidos",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1162",
+    "nome": "Consultar Últimas Faturas de água e/ou esgoto",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2637",
+    "nome": "Solicitar Autorregularização de ICMS",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "734",
+    "nome": "Solicitar Certificado de Conclusão do Ensino Médio",
+    "orgao": "Secretaria de Estado da Educação",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2377",
+    "nome": "Validar Certidão Negativa de Débitos - AGR",
+    "orgao": "Agência Goiana de Regulação, Controle e Fiscalização de Serviços Públicos",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "53",
+    "nome": "Registar Cisão de Empresas - JUCEG",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "460",
+    "nome": "Realizar Consulta quantitativa sobre Processos Administrativos Disciplinares e Sindicâncias dos órgãos e entidades",
+    "orgao": "Controladoria-Geral do Estado de Goiás",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2137",
+    "nome": "Alterar Senha do Recadastramento Anual",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1718",
+    "nome": "Cadastrar e Alterar Instituição de Longa Permanência para Idosos e seus Acolhidos",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1199",
+    "nome": "Informar Trânsito de Equídeos (Movimentação)",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "2678",
+    "nome": "Solicitar Parcelamento de Tributos Estaduais",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "634",
+    "nome": "Cadastrar ou recadastrar veículo para prestação de serviço de fretamento",
+    "orgao": "Agência Goiana de Regulação, Controle e Fiscalização de Serviços Públicos",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1127",
+    "nome": "Emitir Certificado de Inspeção Sanitária modelo E -CIS -e",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1719",
+    "nome": "Consultar Instituições de Longa Permanência para Idosos",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "1597",
+    "nome": "Validar Declaração de Vínculo Funcional com a Administração Pública Estadual",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Digitalizado"
+  },
+  {
+    "id": "697",
+    "nome": "Solicitar Passe Livre Estudantil",
+    "orgao": "Secretaria de Estado de Desenvolvimento Social",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "700",
+    "nome": "Participar de Processo Seletivo para o Aprendiz do Futuro",
+    "orgao": "Secretaria de Estado de Desenvolvimento Social",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "638",
+    "nome": "Baixar Restrição Administrativa - Auto de infração",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "721",
+    "nome": "Solicitar Instalação ou Reparo de Sinalização de Trânsito",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "584",
+    "nome": "Consultar e Acompanhar Processo Administrativo Tributário",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "715",
+    "nome": "Autenticar Livros Fiscais (Autenticação, Alteração e Cancelamento)",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "688",
+    "nome": "Solicitar Liberação de Veículos Retidos no DETRAN",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "561",
+    "nome": "Emitir DARE - CADIN ESTADUAL",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "292",
+    "nome": "Solicitar Troca da CNH Provisória pela Definitiva",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "299",
+    "nome": "Solicitar Permissão Internacional para Dirigir - PID",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "301",
+    "nome": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "614",
+    "nome": "Apresentar defesa em processo tributário eletrônico (PAT-e)",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "238",
+    "nome": "Solicitar abertura de processo ou alteração e/ou inclusão de medicamentos de alto custo - CEMAC JB",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "342",
+    "nome": "Solicitar Ingresso em Cursos de Capacitação Profissional",
+    "orgao": "Secretaria de Estado de Ciência, Tecnologia e Inovação",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "344",
+    "nome": "Solicitar Ingresso em Cursos de Qualificação Profissional",
+    "orgao": "Secretaria de Estado de Ciência, Tecnologia e Inovação",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "685",
+    "nome": "Solicitar Certidão Negativa de Débitos - AGR",
+    "orgao": "Agência Goiana de Regulação, Controle e Fiscalização de Serviços Públicos",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "339",
+    "nome": "Solicitar Ingresso em Cursos Técnicos de Nível Médio.",
+    "orgao": "Secretaria de Estado de Ciência, Tecnologia e Inovação",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "919",
+    "nome": "Indicar real condutor (Transferir pontuação)",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "771",
+    "nome": "Emitir Nota Fiscal Avulsa",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "827",
+    "nome": "Solicitar Não Incidência de IPVA - Templo de Qualquer Culto",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "826",
+    "nome": "Solicitar Não Incidência de IPVA - Sindicato",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "736",
+    "nome": "Obter a Primeira Via da Carteira Nacional de Habilitação - CNH",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "952",
+    "nome": "Agendar Atendimento Presencial no Vapt Vupt",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1010",
+    "nome": "Reclamar Sobre a Qualidade da Água",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "947",
+    "nome": "Agendar Atendimento Presencial - Secretaria da Economia",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "983",
+    "nome": "Obter Autorização para Visita Técnica e de Campo em Unidade de Conservação",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "733",
+    "nome": "Obter Extrato Cadastral",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "765",
+    "nome": "Solicitar Reativação de Inscrição Estadual - Economia",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "824",
+    "nome": "Solicitar Não Incidência de IPVA - Entidade Beneficente",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "169",
+    "nome": "Solicitar Ingresso em Curso Superior de Tecnologia.",
+    "orgao": "Secretaria de Estado de Ciência, Tecnologia e Inovação",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1245",
+    "nome": "Solicitar Vaga Para o Curso de Robótica e Programação",
+    "orgao": "Secretaria de Estado de Ciência, Tecnologia e Inovação",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1125",
+    "nome": "Aprovar projetos de reforma junto ao Serviço de Inspeção Estadual - SIE",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1172",
+    "nome": "Consultar Regimes Especiais",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1189",
+    "nome": "Emitir DARE para pagamento à vista de Auto de Infração",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1017",
+    "nome": "Solicitar Autorização para Lançamento de Efluentes não Domésticos.",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1220",
+    "nome": "Solicitar Carteira de Identidade Nacional - CIN",
+    "orgao": "Delegacia Geral da Polícia Civil do Estado de Goiás",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1244",
+    "nome": "Renovar Processo para Medicamento de Alto Custo - CEMAC JB",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "989",
+    "nome": "Obter Autorização para Prestação de Serviço de Condutor de Visitantes em Unidade de Conservação do Estado de Goiás",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "897",
+    "nome": "Emitir Documentos Fiscais",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "990",
+    "nome": "Requerer Criação de Reserva Particular do Patrimônio Natural",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "435",
+    "nome": "Solicitar Cópia / Vistas de Processo Administrativo Tributário e Não Tributário",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "825",
+    "nome": "Solicitar Não Incidência de IPVA - Órgão Público",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "789",
+    "nome": "Solicitar Isenção de IPVA - Pessoa com Deficiência (PcD)",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1917",
+    "nome": "Solicitar Retificação no Sistema de Captação e Auditoria dos Anexos de Combustíveis - SCANC",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "452",
+    "nome": "Tomar posse em Cargo Público",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "2697",
+    "nome": "Consultar Calendário Fiscal do ICMS e PROTEGE",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "791",
+    "nome": "Solicitar isenção de IPVA - Mototáxi",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "2597",
+    "nome": "Cadastrar Nota Fiscal de Veículo Importado",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1132",
+    "nome": "Retificar Declaração de ITCD",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1227",
+    "nome": "Solicitar Cadastro de Artesão",
+    "orgao": "Secretaria de Estado da Retomada",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "855",
+    "nome": "Excluir Contador no Cadastro de Contribuintes do Estado",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "757",
+    "nome": "Alterar Dados no Cadastro Estadual de Contribuintes - Economia",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "2277",
+    "nome": "Solicitar Parcelamento de ICMS, IPVA e ITCD.",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "837",
+    "nome": "Solicitar Restituição de ICMS pago indevido",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "775",
+    "nome": "Solicitar Isenção de ICMS e IPVA – Pessoa com Deficiência (PcD)",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "726",
+    "nome": "Obter Cadastro para Acesso Restrito",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "829",
+    "nome": "Solicitar redução do valor do IPVA para veículo de locadora",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "793",
+    "nome": "Solicitar Isenção de IPVA - Transporte Escolar",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "760",
+    "nome": "Obter Baixa de Inscrição Cadastral",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "763",
+    "nome": "Obter Paralisação Temporária da Inscrição Estadual",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "790",
+    "nome": "Solicitar isenção de ICMS e IPVA – Táxi",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1231",
+    "nome": "Inscrever-me na Seleção para Educação Profissional, Programas de Pesquisas e Ações de Extensão",
+    "orgao": "Secretaria de Estado da Retomada",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "844",
+    "nome": "Solicitar Restituição de IPVA",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "830",
+    "nome": "Solicitar a Baixa da Isenção ou da não Incidência do IPVA",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "832",
+    "nome": "Solicitar a Declaração de Inexistência de Débitos de ICMS para alienação antecipada do veículo",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1315",
+    "nome": "Emitir Documento de Arrecadação - Dare - Difal Não Contribuinte",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1200",
+    "nome": "Obter Recurso do Programa Pra Ter Onde Morar - Aluguel Social",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "794",
+    "nome": "Solicitar isenção de IPVA - Transporte de Turismo",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1194",
+    "nome": "Emitir Documento de Arrecadação de Honorários Advocatícios",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "850",
+    "nome": "Solicitar Desoneração de IPVA - Perda Total",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "2660",
+    "nome": "Regularizar IPVA de veículo registrado em outro estado",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1797",
+    "nome": "Realizar Prova de Legislação de Trânsito - Presencial",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "2659",
+    "nome": "Solicitar Aplicação do Desconto do IPVA Quando Não Aplicado Automaticamente",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "852",
+    "nome": "Solicitar ou atualizar isenção de IPVA por furto ou roubo do veículo",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1357",
+    "nome": "Solicitar Convalidação",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "796",
+    "nome": "Solicitar Isenção de IPVA - Táxi",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1326",
+    "nome": "Solicitar Regularização Fiscal IPVA - Negocie Já",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1323",
+    "nome": "Solicitar Inclusão, Alteração ou Exclusão de BEBIDAS na Pauta de Valores Referenciais do ICMS",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1325",
+    "nome": "Solicitar Regularização Fiscal ICMS - Negocie Já",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1327",
+    "nome": "Solicitar Regularização Fiscal ITCD - Negocie Já",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1130",
+    "nome": "Declarar o Imposto sobre Herança e Doação - ITCD",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1131",
+    "nome": "Emitir 2ª via do Documento de Arrecadação - DARE - do Imposto sobre Herança e Doação - ITCD",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1312",
+    "nome": "Oferecer garantia real para parcelamento existente",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1303",
+    "nome": "Apresentar Demonstrativo de Apuração da Restituição do ICMS-ST",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1341",
+    "nome": "Solicitar baixa do cheque (Subsídio)",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1133",
+    "nome": "Solicitar Restituição do Imposto sobre Herança e Doação - ITCD",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1036",
+    "nome": "Credenciar empresa para uso de papel imune -RECOPI",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1316",
+    "nome": "Solicitar Autorregularização de ITCD",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "2717",
+    "nome": "Solicitar Consulta de Retorno por Telessaúde no Hospital Estadual Alberto Rassi (HGG)",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "2198",
+    "nome": "Consultar Empresas Fornecedoras de Mídias Cadastradas na SECOM",
+    "orgao": "Secretaria de Estado da Comunicação",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "854",
+    "nome": "Incluir Contador no Cadastro de Contribuintes do Estado",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "731",
+    "nome": "Emitir Documento de Arrecadação de Receitas Estaduais - DARE",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "2097",
+    "nome": "Realizar Cadastro no Portal de Aplicações da Secretaria da Economia",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1122",
+    "nome": "Registrar Estabelecimento junto ao Serviço de Inspeção Estadual - SIE",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "800",
+    "nome": "Solicitar isenção de IPVA - Ambulância",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "1240",
+    "nome": "Solicitar Não Incidência de IPVA",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "2617",
+    "nome": "Responder Notificação do IPVA",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Parcialmente Digital"
+  },
+  {
+    "id": "656",
+    "nome": "Solicitar Passe Livre da Pessoa com Deficiência",
+    "orgao": "Secretaria de Estado de Desenvolvimento Social",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "657",
+    "nome": "Verificar regularidade de cadastro para fins de isenção no IPVA",
+    "orgao": "Agência Goiana de Regulação, Controle e Fiscalização de Serviços Públicos",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "602",
+    "nome": "Solicitar Inclusão de Gravame (Financiamento)",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "507",
+    "nome": "Buscar Apoio ao Investidor",
+    "orgao": "Secretaria de Estado de Indústria, Comércio e Serviços",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "508",
+    "nome": "Revalidação de diploma de mestrado ou doutorado estrangeiros",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "418",
+    "nome": "Obter Financiamento da Cadeia Produtiva Mineral",
+    "orgao": "Secretaria de Estado de Indústria, Comércio e Serviços",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "661",
+    "nome": "Solicitar emplacamento para veículos de aluguel",
+    "orgao": "Agência Goiana de Regulação, Controle e Fiscalização de Serviços Públicos",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "663",
+    "nome": "Solicitar liberação de veículo removido por realizar transporte em desconformidade com a legislação",
+    "orgao": "Agência Goiana de Regulação, Controle e Fiscalização de Serviços Públicos",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "468",
+    "nome": "Localizar pessoa desaparecida",
+    "orgao": "Secretaria de Estado da Segurança Pública",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "469",
+    "nome": "Entregar/protocolar documentos junto à SSPGO",
+    "orgao": "Secretaria de Estado da Segurança Pública",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "512",
+    "nome": "Participar de Eventos paralímpicos",
+    "orgao": "Secretaria de Estado do Esporte e Lazer",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "513",
+    "nome": "Solicitar liberação de veículo apreendido",
+    "orgao": "Secretaria de Estado da Segurança Pública",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1998",
+    "nome": "Solicitar Ação do Programa Dignidade Menstrual",
+    "orgao": "Secretaria de Estado de Desenvolvimento Social",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "711",
+    "nome": "Solicitar Documentos Escolares de Instituições de Ensino Extintas",
+    "orgao": "Secretaria de Estado da Educação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "712",
+    "nome": "Solicitação de voz em sessão plenária do Conselho Universitário",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "471",
+    "nome": "Praticar atividade física na área da Cultura Corporal para interação social e saúde",
+    "orgao": "Secretaria de Estado do Esporte e Lazer",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "423",
+    "nome": "Ingresso em curso de graduação como portador de diploma de graduação",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "593",
+    "nome": "Agendar Visitas a Biblioteca Braille José Álvares de Azevedo",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "371",
+    "nome": "Solicitar Análise de Sementes",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "590",
+    "nome": "Solicitar Devolução Previdenciária - Civil",
+    "orgao": "Goiás Previdência",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "642",
+    "nome": "Obter Incentivo Financeiro - CENTROPRODUZIR",
+    "orgao": "Secretaria de Estado de Indústria, Comércio e Serviços",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "666",
+    "nome": "Pesquisar na Biblioteca Antônio Borges Teixeira do Museu Pedro Ludovico",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "419",
+    "nome": "Solicitar Capacitação e Apoio Técnico para Equipes da Assistência Social",
+    "orgao": "Secretaria de Estado de Desenvolvimento Social",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "421",
+    "nome": "Solicitar Certidão de Tempo de Contribuição - CTC",
+    "orgao": "Goiás Previdência",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "422",
+    "nome": "Receber transporte terrestre para o atleta",
+    "orgao": "Secretaria de Estado do Esporte e Lazer",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "514",
+    "nome": "Retirar Extrato de Ocorrência",
+    "orgao": "Secretaria de Estado da Segurança Pública",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "516",
+    "nome": "Obter informações sobre veículo leiloado",
+    "orgao": "Secretaria de Estado da Segurança Pública",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "723",
+    "nome": "Solicitar credenciamento para centro de formação de condutores e afins",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "725",
+    "nome": "Solicitar aprovação do calendário escolar anual de instituição de ensino jurisdicionada ao Conselho Estadual de Educação de Goiás",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "378",
+    "nome": "Trancamento de matrícula na graduação",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "580",
+    "nome": "Agendar Visita Mediada ao Museu Goiano Professor Zoroastro Artiaga",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "570",
+    "nome": "Locar espaço esportivo para realização de eventos",
+    "orgao": "Secretaria de Estado do Esporte e Lazer",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "598",
+    "nome": "Agendar Visitas a Biblioteca Estadual Pio Vargas",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "650",
+    "nome": "Solucionar pendências em veículos oriundos de leilão (exceto os da Receita Federal)",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "674",
+    "nome": "Solucionar pendências em veículos oriundos de leilão e doação",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "629",
+    "nome": "Solicitar Capacitação para os Integrantes da Rede de Atendimento às Vítimas de Violência Doméstica",
+    "orgao": "Secretaria de Estado de Desenvolvimento Social",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "631",
+    "nome": "Solicitar Ação de Prevenção à Violência contra a Mulher - Protocolo Todos por Elas",
+    "orgao": "Secretaria de Estado de Desenvolvimento Social",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "616",
+    "nome": "Solicitar regularização de ocupação de imóvel público estadual urbano, por venda direta",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "658",
+    "nome": "Solicitar Auxílio Financeiro para Entidades e Hospitais",
+    "orgao": "Secretaria de Estado de Desenvolvimento Social",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "659",
+    "nome": "Obter Crédito Outorgado - COMEXPRODUZIR",
+    "orgao": "Secretaria de Estado de Indústria, Comércio e Serviços",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "654",
+    "nome": "Solicitar Auxílio Financeiro para Complementação Nutricional",
+    "orgao": "Secretaria de Estado de Desenvolvimento Social",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "667",
+    "nome": "Agendar Pesquisa ou Consulta no Acervo Fotográfico, Fonográfico e Videográfico do Museu da Imagem e do Som de Goiás",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "670",
+    "nome": "Obter Acesso ao Programa Nacional de Crédito Fundiário (PNCF)",
+    "orgao": "Secretaria de Estado de Agricultura, Pecuária e Abastecimento",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "696",
+    "nome": "Solicitar policiamento não emergencial",
+    "orgao": "Polícia Militar do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "708",
+    "nome": "Atender Solicitação de extrato de ocorrência",
+    "orgao": "Polícia Militar do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "703",
+    "nome": "Solicitar Capacitação para os conselheiros Tutelares",
+    "orgao": "Secretaria de Estado de Desenvolvimento Social",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "605",
+    "nome": "Solicitar Atendimento ao Estrangeiro Residente no Estado de Goiás",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "582",
+    "nome": "Solicitar certidão de violação aos direitos do consumidor",
+    "orgao": "Secretaria de Estado da Segurança Pública",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "583",
+    "nome": "Participar dos Jogos Abertos de Goiás",
+    "orgao": "Secretaria de Estado do Esporte e Lazer",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "601",
+    "nome": "Fornecer Informações de Nacional Enfermo no Exterior",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "620",
+    "nome": "Obter Crédito Outorgado - LOGPRODUZIR",
+    "orgao": "Secretaria de Estado de Indústria, Comércio e Serviços",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "648",
+    "nome": "Assistir a Filmes no Cine Teatro São Joaquim",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "671",
+    "nome": "Pesquisar no Acervo e Biblioteca do Museu Goiano Professor Zoroastro Artiaga",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "679",
+    "nome": "Solicitar Auxílio Funerário a Goianos Vitimados no Exterior",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "680",
+    "nome": "Fornecer Informação e Tramitação em Casos de Detenção no Exterior",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "660",
+    "nome": "Solicitar Capacitação Técnica para Grupos Reflexivos - Gêneros e Violência Doméstica",
+    "orgao": "Secretaria de Estado de Desenvolvimento Social",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "2317",
+    "nome": "Solicitar a cessão de uso do Centro de Convenções de Anápolis",
+    "orgao": "Secretaria de Estado da Retomada",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "673",
+    "nome": "Solicitar inclusão e/ou exclusão de dependentes para fins de Imposto de Renda",
+    "orgao": "Goiás Previdência",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "555",
+    "nome": "Solicitar cópia impressa de processos",
+    "orgao": "Agência Goiana de Regulação, Controle e Fiscalização de Serviços Públicos",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "716",
+    "nome": "Agendar Visitar Mediada a Gibiteca Estadual Jorge Braga",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "717",
+    "nome": "Emissão de atestado de capacidade técnica para fornecedores e executores de serviços e obras",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "467",
+    "nome": "Consultar a existência de processo disciplinar instaurado ou em trâmite em face de servidor público estadual",
+    "orgao": "Controladoria-Geral do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "505",
+    "nome": "Solicitação de serviços tecnológicos",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "585",
+    "nome": "Solicitar DARE junto ao PROCON",
+    "orgao": "Secretaria de Estado da Segurança Pública",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "587",
+    "nome": "Participar de Eventos Esportivos",
+    "orgao": "Secretaria de Estado do Esporte e Lazer",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "589",
+    "nome": "Oferta de Capacitação em Empreendedorismo",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "577",
+    "nome": "Obter cessão/permissão de uso para ginásios, parques e centros de esporte e lazer",
+    "orgao": "Secretaria de Estado do Esporte e Lazer",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "579",
+    "nome": "Capacitação em Empreendedorismo Inovador e Desenvolvimento Tecnológico",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "559",
+    "nome": "Apoio no registro de marcas e patentes",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "294",
+    "nome": "Agendar Eventos no Teatro Goiânia",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "2837",
+    "nome": "Solicitar Substituição de Declarante do ITCD",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "309",
+    "nome": "Obter a troca da Carteira de Habilitação Estrangeira",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "689",
+    "nome": "Realizar exame de Raiva",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "690",
+    "nome": "Solicitar Atendimento Emergencial",
+    "orgao": "Polícia Militar do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "293",
+    "nome": "Solicitar Renovação da Carteira Nacional de Habilitação (CNH)",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "223",
+    "nome": "Solicitar dados e informações referentes à atuação do Governo Estadual",
+    "orgao": "Secretaria de Estado da Comunicação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "310",
+    "nome": "Agendar Eventos na Vila Cultural Cora Coralina",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "312",
+    "nome": "Agendar Eventos no Martim Cererê",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "362",
+    "nome": "Solicitar adição ou mudança de categoria da CNH",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "262",
+    "nome": "Solicitar medicamentos para pacientes em tratamento odontológico (dentário) na COEG.",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "313",
+    "nome": "Transferir Carteira Nacional de Habilitação - CNH de outro Estado para Goiás",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "348",
+    "nome": "Obter Reabilitação de CNH categoria AB, A, B, C, D ou E",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "263",
+    "nome": "Solicitar alteração de característica veicular",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "265",
+    "nome": "Alterar Dados Cadastrais",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "229",
+    "nome": "Solicitar o Passaporte da Pessoa Idosa",
+    "orgao": "Secretaria de Estado de Desenvolvimento Social",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "314",
+    "nome": "Assistir a Filmes no Cine Cultura",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "315",
+    "nome": "Receber notícias e informações sobre a gestão estadual",
+    "orgao": "Secretaria de Estado da Comunicação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "350",
+    "nome": "Solicitar troca de placa",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "269",
+    "nome": "Solicitar Débito Automático em Conta",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "270",
+    "nome": "Solicitar credenciamento para agente financeiro",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "233",
+    "nome": "Solicitar Capacitação sobre Políticas Públicas da Pessoa Idosa",
+    "orgao": "Secretaria de Estado de Desenvolvimento Social",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "316",
+    "nome": "Solicitar credenciamento para revenda de veículos",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "351",
+    "nome": "Agendar Visita Mediada ao Museu Ferroviário de Pires do Rio",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "354",
+    "nome": "Agendar Visita Mediada ao Palácio Conde dos Arcos",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "271",
+    "nome": "Alterar tipo de Contribuição (por idade ou contracheque)",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "236",
+    "nome": "Solicitar registro de contrato de comodato",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "321",
+    "nome": "Solicitar Alteração de Dados da CNH",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "355",
+    "nome": "Agendar Visita Mediada ao Museu Pedro Ludovico",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "356",
+    "nome": "Alteração de matriz curricular de curso da graduação",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "283",
+    "nome": "Solucionar Críticas de CRV em transferências de veículos de outros Estados",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "358",
+    "nome": "Exame de Proficiência em disciplina na graduação",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "359",
+    "nome": "Realização de exercícios domiciliares para abono de falta",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "360",
+    "nome": "Revisão de nota na graduação",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "286",
+    "nome": "Solicitar Baixa de Veículos",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "288",
+    "nome": "Baixar Restrição Administrativa - Média Monta",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "552",
+    "nome": "Solicitar Restituição ou Ressarcimento de Multas",
+    "orgao": "Agência Goiana de Infraestrutura e Transportes",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "290",
+    "nome": "Solicitar embargo ou desembargo de licenciamento",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "257",
+    "nome": "Agendar atendimento odontológico a pacientes portadores de deficiência",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "681",
+    "nome": "Parcelar débito, inscrito ou não em dívida ativa da AGR",
+    "orgao": "Agência Goiana de Regulação, Controle e Fiscalização de Serviços Públicos",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "682",
+    "nome": "Recuperar documentos",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "291",
+    "nome": "Solicitar transferência de veículo de outro Estado para Goiás (UF)",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "334",
+    "nome": "Agendar Visita Mediada a exposições do Museu da Imagem e do Som de Goiás",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "303",
+    "nome": "Agendar Eventos no Cine Teatro São Joaquim",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "608",
+    "nome": "Agendar Visita Mediada Para o Centro Cultural Octo Marques",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "242",
+    "nome": "Solicitar 3ª placa",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "324",
+    "nome": "Obter a Primeira CNH \"ACC\" Autorização para Conduzir Ciclomotores",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "308",
+    "nome": "Comunicar Venda de Veículo",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "821",
+    "nome": "Realizar exame de brucelose bovina e bubalina",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "865",
+    "nome": "Obter informação sobre intoxicação e acidentes com animais peçonhentos",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "951",
+    "nome": "Solicitar análise de prescrição administrativa",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "978",
+    "nome": "Obter Mediação, por Autocomposição, em Processos de Multas Ambientais para Conversão",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "979",
+    "nome": "Informar denúncia de irregularidade",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "980",
+    "nome": "Obter Análise Documental para o Credenciamento para o Licenciamento de Atividades de Impacto Local",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "737",
+    "nome": "Solicitar Informações Históricas Sobre Bens do Patrimônio Cultural",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1011",
+    "nome": "Informar sobre hidrômetro furtado.",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1002",
+    "nome": "Agendar coleta de óleo residual de fritura",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "937",
+    "nome": "Comercializar produtos na CEASA-GO - Produtor Rural",
+    "orgao": "Centrais de Abastecimento de Goiás S/A",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "938",
+    "nome": "Solicitar cadastro para entrada no Palácio Pedro Ludovico Teixeira",
+    "orgao": "Secretaria de Estado da Casa Militar",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "965",
+    "nome": "Obter Informações Meteorológicas, Hidrológicas e de Qualidade da Água e do Ar",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "970",
+    "nome": "Solicitar Revisão do Cadastro da Unidade Usuária",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1009",
+    "nome": "Solicitar emissão de fatura em Braille.",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1008",
+    "nome": "Solicitar alteração do dia do vencimento da fatura.",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "982",
+    "nome": "Solicitar ligação de água - SANEAGO",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1005",
+    "nome": "Solicitar supressão da ligação de água.",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "732",
+    "nome": "Solicitar Declaração de Não Tombamento",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "912",
+    "nome": "Solicitar Credenciamento como Vistoriador Veicular",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "914",
+    "nome": "Solicitar Atendimento para o Estudante Surdo ou com Deficiência Auditiva",
+    "orgao": "Secretaria de Estado da Educação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "904",
+    "nome": "Solicitar Aproveitamento de Estudos",
+    "orgao": "Secretaria de Estado da Educação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "906",
+    "nome": "Solicitar Reclassificação de Estudos",
+    "orgao": "Secretaria de Estado da Educação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1006",
+    "nome": "Solicitar Alteração de titularidade na conta de água.",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "927",
+    "nome": "Agendar Mostras ou Festivais no Cine Cultura",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "915",
+    "nome": "Solicitar Atendimento Educacional ao Estudante com Deficiência Visual (cego, baixa visão ou visão monocular)",
+    "orgao": "Secretaria de Estado da Educação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "940",
+    "nome": "Solicitar transplante de córnea e esclera",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "955",
+    "nome": "Enfrentar eventos que perturbem a ordem e a paz social",
+    "orgao": "Polícia Militar do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "972",
+    "nome": "Emitir guia para lançamento de efluentes provenientes de caminhão limpa-fossa",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "966",
+    "nome": "Obter Autorização para Pesquisa em Unidade de Conservação",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "973",
+    "nome": "Solicitar corte do fornecimento de água a pedido do usuário",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1000",
+    "nome": "Alterar local da ligação de água.",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "999",
+    "nome": "Alterar local da ligação de esgoto.",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1001",
+    "nome": "Negociar débitos tarifários e financiar valores.",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "907",
+    "nome": "Solicitar Avanço de Estudos",
+    "orgao": "Secretaria de Estado da Educação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "908",
+    "nome": "Solicitar credenciamento para alteração de características e/ou de gravação de chassi",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "928",
+    "nome": "Obter Capacitação na Área de Organização Social",
+    "orgao": "Agência Goiana de Assistência Técnica, Extensão Rural e Pesquisa Agropecuária",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "819",
+    "nome": "Realizar exame de Anemia Infecciosa Equina (AIE)",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "916",
+    "nome": "Solicitar Cartão de Estacionamento para Pessoa com Deficiência ou Mobilidade Reduzida",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "941",
+    "nome": "Solicitar tratamento de alta complexidade não disponível em Goiás",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "880",
+    "nome": "Solicitar autorização para ofertar cursos de nível superior em instituição jurisdicionada ao Conselho Estadual de Educação",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "974",
+    "nome": "Comprar água em caminhão pipa",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "968",
+    "nome": "Solicitar contestação do valor da fatura",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "735",
+    "nome": "Solicitar Certidão de Bem Tombado",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "975",
+    "nome": "Solicitar desobstrução de esgoto",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1004",
+    "nome": "Solicitar religação de água.",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1003",
+    "nome": "Reativar ligação de água suprimida",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "909",
+    "nome": "Solicitar Aceleração de Estudos",
+    "orgao": "Secretaria de Estado da Educação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "766",
+    "nome": "Solicitar autorização para matricular aluno menor de idade na Educação de Jovens e Adultos (EJA)",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "65",
+    "nome": "Apresentar Recurso ao Plenário da JUCEG",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "145",
+    "nome": "Viabilizar acesso a material para pesquisa acadêmica",
+    "orgao": "Diretoria Geral de Polícia Penal",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "82",
+    "nome": "Obter assessoria de regularização fundiária para os Municípios",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "83",
+    "nome": "Receber Assistência Técnica e Extensão Rural Continuada",
+    "orgao": "Agência Goiana de Assistência Técnica, Extensão Rural e Pesquisa Agropecuária",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "84",
+    "nome": "Obter Assessoria para Elaboração de Projetos com Acesso ao Crédito Rural",
+    "orgao": "Agência Goiana de Assistência Técnica, Extensão Rural e Pesquisa Agropecuária",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "111",
+    "nome": "Sugerir Pauta para Programas Jornalísticos das Rádios",
+    "orgao": "Agência Brasil Central",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "218",
+    "nome": "Solicitar Registro e Emplacamento de Veículo Novo",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "222",
+    "nome": "Obter Declaração de Aptidão ao Programa Nacional de Fortalecimento a Agricultura Familiar",
+    "orgao": "Agência Goiana de Assistência Técnica, Extensão Rural e Pesquisa Agropecuária",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "85",
+    "nome": "Obter o Cadastro Ambiental Rural",
+    "orgao": "Agência Goiana de Assistência Técnica, Extensão Rural e Pesquisa Agropecuária",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "86",
+    "nome": "Obter Palestras ou Conferências",
+    "orgao": "Agência Goiana de Assistência Técnica, Extensão Rural e Pesquisa Agropecuária",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "106",
+    "nome": "Solicitar atendimento de emergência",
+    "orgao": "Corpo de Bombeiros Militar",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "192",
+    "nome": "Registro de diplomas de instituições de ensino superior",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "197",
+    "nome": "Expedição de 2ª via de Diploma",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "198",
+    "nome": "Solicitar mudança de categoria do veículo",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "110",
+    "nome": "Utilização da Tribuna Acadêmica do Conselho Universitário",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "96",
+    "nome": "Obter Carteira Blaster Cabo de Fogo",
+    "orgao": "Delegacia Geral da Polícia Civil do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "97",
+    "nome": "Obter Carteira Blaster Pirotécnico",
+    "orgao": "Delegacia Geral da Polícia Civil do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "200",
+    "nome": "Solicitar baixa de gravame de restrição tributária",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "203",
+    "nome": "Solicitar Cancelamento de Registro de Contrato de Comodato “Distrato”",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "205",
+    "nome": "Atestado de veracidade de diploma e documentos acadêmicos",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "207",
+    "nome": "Solicitar Adesão ao Ipasgo Saúde",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "208",
+    "nome": "Solicitar Adesão para Futuro Pensionista",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "99",
+    "nome": "Obter Certidão de Registro Geral",
+    "orgao": "Delegacia Geral da Polícia Civil do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "209",
+    "nome": "Solicitar Adesão para Ex-Servidor, Convênio e Mandato Eletivo",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "210",
+    "nome": "Solicitar continuidade no IPASGO",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "211",
+    "nome": "Incluir Dependentes",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "212",
+    "nome": "Solicitar Inclusão de Dependentes que contribuam em Cálculo Atuarial (por idade)",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "213",
+    "nome": "Cadastro e emissão de carteirinha na Biblioteca",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "4",
+    "nome": "Prestar informações a jornalistas, órgãos de imprensa e assessorias de comunicação",
+    "orgao": "Controladoria-Geral do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "148",
+    "nome": "Emitir Documento de Arrecadação de Receitas Estaduais (DARE) para pagamento de dívida ativa não tributária",
+    "orgao": "Procuradoria-Geral do Estado",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "149",
+    "nome": "Obter pensão Especial Federal e/ou Estadual Césio-137",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "151",
+    "nome": "Agendar atendimento ambulatorial e monitoramento de radioacidentados",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "54",
+    "nome": "Solicitar consulta a documentos arquivados - JUCEG",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "11",
+    "nome": "Solicitar Cadastro de Entidade para Concessão de Consignação",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "89",
+    "nome": "Obter Pareceres e Laudos Técnicos",
+    "orgao": "Agência Goiana de Assistência Técnica, Extensão Rural e Pesquisa Agropecuária",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "113",
+    "nome": "Agendar atendimento multiprofissional de infantojuvenil",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "55",
+    "nome": "Expedir Carteira de Exercício Profissional",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "155",
+    "nome": "Fazer Curso de Reciclagem DETRAN - Presencial",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "58",
+    "nome": "Registrar Matrícula e Cancelamento de Matrícula de Leiloeiro",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "59",
+    "nome": "Solicitar Bloqueio ou Desbloqueio de CPF na JUCEG",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "191",
+    "nome": "Expedição de 1ª via de Diploma",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "63",
+    "nome": "Solicitar Análise de Recurso ao DREI - JUCEG",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "88",
+    "nome": "Obter Assessoria na Área de Organização Rural",
+    "orgao": "Agência Goiana de Assistência Técnica, Extensão Rural e Pesquisa Agropecuária",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "34",
+    "nome": "Incubação de Empresas pelo PROIN.UEG",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "36",
+    "nome": "Ingresso em Cursos de Graduação Por Meio de Processos Seletivos Especiais",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "38",
+    "nome": "Concorrer a uma vaga pelo Vestibular da UEG",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "138",
+    "nome": "Obter restituição de taxa em Geral",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "139",
+    "nome": "Obter restituição de Multas",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "164",
+    "nome": "Agendar Terapias Integrativas e Complementares no Centro Estadual de Referência em Medicina Integrativa e Complementar - CREMIC",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "39",
+    "nome": "Ingresso em Cursos de Pós-Graduação Lato Sensu (especializações)",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "40",
+    "nome": "Ingresso em Cursos de Pós-Graduação Stricto Sensu (mestrado e doutorado)",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "41",
+    "nome": "Matrícula em Disciplinas Isoladas (aluno especial)",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "140",
+    "nome": "Solicitar isenção de taxas de veículo para entes públicos",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "141",
+    "nome": "Emitir Certidão Carcerária e Dias Trabalhados",
+    "orgao": "Diretoria Geral de Polícia Penal",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "43",
+    "nome": "Renovação presencial de empréstimo de material da biblioteca",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "44",
+    "nome": "Reserva presencial de material da biblioteca",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "156",
+    "nome": "Realizar conciliação, mediação e arbitragem",
+    "orgao": "Procuradoria-Geral do Estado",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "167",
+    "nome": "Acompanhar e encaminhar o paciente judiciário adeso ao programa de Atenção Integral ao Louco Infrator",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "76",
+    "nome": "Obter Escrituras de Imóveis Financiados pela Extinta COHAB",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "77",
+    "nome": "Realizar a transferência de titularidade de imóvel(eis) financiado(s) pela extinta Companhia de Habitação de Goiás - COHAB-GO",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "160",
+    "nome": "Adquirir Sementes Melhoradas para Plantio",
+    "orgao": "Agência Goiana de Assistência Técnica, Extensão Rural e Pesquisa Agropecuária",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "78",
+    "nome": "Renegociar Dividas de Imóveis Financiados pela Extinta COHAB",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "81",
+    "nome": "Obter Regularização Fundiária em Áreas do Estado",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1049",
+    "nome": "Emitir via do contrato de imóvel(eis) financiado(s) pela extinta Companhia de Habitação de Goiás - COHAB-GO",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1050",
+    "nome": "Emitir autorização para lavratura de escritura de imóvel(eis) financiado(s) pela extinta Companhia de Habitação de Goiás - COHAB-GO",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1222",
+    "nome": "Requerer Atendimento em Demandas Apresentadas pelos Empreendimentos de Uso e Manejo de Fauna – SISPASS, SISFAUNA e SEI",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1084",
+    "nome": "Obter Parceria para Chamamento Público para Municípios",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1023",
+    "nome": "Solicitar reposição de tampão (PV de esgoto)",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1024",
+    "nome": "Solicitar Recuperação de Passeio.",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1051",
+    "nome": "Emitir liberação de caução hipotecário de imóvel(eis) financiado(s) pela extinta Companhia de Habitação de Goiás - COHAB-GO",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1086",
+    "nome": "Solicitar 2ª Via de Certificado do Exame Nacional do Ensino Médio (Enem) e Exame Nacional para Certificação de Competências de Jovens e Adultos (Encceja)",
+    "orgao": "Secretaria de Estado da Educação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1025",
+    "nome": "Solicitar inclusão no Programa Água Social",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1052",
+    "nome": "Verificar a situação de imóvel(eis) financiado(s) pela extinta Companhia de Habitação de Goiás - COHAB-GO",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1053",
+    "nome": "Realizar alteração de endereço de correspondência de imóvel(eis) financiado(s) pela extinta Companhia de Habitação de Goiás - COHAB-GO",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1225",
+    "nome": "Obter Licenciamento Ambiental ou Atos Autorizativos, Via Plataforma SGA/SEI.",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1087",
+    "nome": "Solicitar Autenticidade e Veracidade de Documentos Escolares",
+    "orgao": "Secretaria de Estado da Educação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1217",
+    "nome": "Obter Homologação de Cadastro de Criador Amador de Passeriforme",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1218",
+    "nome": "Obter Autorização para Uso de Manejo de Fauna na Condição ‘Ex Situ’ (em cativeiro)",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1207",
+    "nome": "Requerer Parcelamento de Débitos de Taxas de Controle de Fiscalização Ambiental",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1208",
+    "nome": "Obter Declaração de Trâmite de Processo",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1246",
+    "nome": "Solicitar Cursos de Robótica, Informática Básica, Manutenção de Computadores e Celulares",
+    "orgao": "Secretaria de Estado de Ciência, Tecnologia e Inovação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1047",
+    "nome": "Solicitar Certidão Negativa de Débitos da AGEHAB",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1081",
+    "nome": "Obter Recursos para Executar Obras de Interesse Social",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1210",
+    "nome": "Solicitar Acesso a Processo Físico da SEMAD",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1211",
+    "nome": "Pedido de Lista de Documentos",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1212",
+    "nome": "Pedido de Informação Geral",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1019",
+    "nome": "Solicitar individualização da água",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1020",
+    "nome": "Solicitar retirada de entulhos.",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1248",
+    "nome": "Receber orientação sobre captação de recursos da União para o turismo",
+    "orgao": "Agência Estadual de Turismo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1048",
+    "nome": "Obter Declaração de Tempo de Trabalho na AGEHAB - Requerimento Anexo 8",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1249",
+    "nome": "Solicitar informações sobre Cursos para o Setor do Turismo",
+    "orgao": "Agência Estadual de Turismo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1113",
+    "nome": "Solicitar Averbação de Cursos Especiais",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1082",
+    "nome": "Obter Parceria para Chamamento Público de Entidades",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1016",
+    "nome": "Solicitar Análise e Liberação de Projetos de Sistema de Abastecimento de Água (SAA) e\\ou Sistema de Esgotamento Sanitário (SES) de Terceiros.",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1021",
+    "nome": "Solicitar recuperação de buraco.",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1045",
+    "nome": "Encaminhar solicitações/documentos ao Governador, Primeira Dama e Secretário.",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1046",
+    "nome": "Solicitar transplante de Rins com doador falecido.",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "484",
+    "nome": "Solicitar treinamento de como fazer cadastro no CADASTUR",
+    "orgao": "Agência Estadual de Turismo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "485",
+    "nome": "Obter apoio para eventos com fluxo turístico",
+    "orgao": "Agência Estadual de Turismo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "486",
+    "nome": "Divulgar e promover os destinos turísticos",
+    "orgao": "Agência Estadual de Turismo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "896",
+    "nome": "Gerar Cartão Virtual Ipasgo Fácil",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "933",
+    "nome": "Realizar a venda de áreas entre empresas",
+    "orgao": "Companhia de Desenvolvimento Economico de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "400",
+    "nome": "Transferência interna na graduação",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "401",
+    "nome": "Participar de Missões Comerciais",
+    "orgao": "Secretaria de Estado de Indústria, Comércio e Serviços",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "959",
+    "nome": "Atender Ocorrências Envolvendo Crimes Relacionados a Lei Maria da Penha",
+    "orgao": "Polícia Militar do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "404",
+    "nome": "Sugerir Pauta para Programas Jornalísticos da TV Brasil Central",
+    "orgao": "Agência Brasil Central",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "449",
+    "nome": "Obter Qualificação de Produtor Rural para Participação em Cursos, Palestras e Eventos",
+    "orgao": "Secretaria de Estado de Agricultura, Pecuária e Abastecimento",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "450",
+    "nome": "Emissão de Certificados de Conclusão de Curso de Pós-Graduação Lato Sensu - 1ª via",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "454",
+    "nome": "Praticar atividade física para promoção da saúde com acompanhamento nutricional e fisioterapia",
+    "orgao": "Secretaria de Estado do Esporte e Lazer",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1417",
+    "nome": "Solicitar Certidão de Localização de Bens Imóveis Versão Completa (LDA)",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "936",
+    "nome": "Comercializar produtos na CEASA-GO em Box ou Loja",
+    "orgao": "Centrais de Abastecimento de Goiás S/A",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "448",
+    "nome": "Solicitar Material de Apoio sobre Crédito Rural e Mercados",
+    "orgao": "Secretaria de Estado de Agricultura, Pecuária e Abastecimento",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "537",
+    "nome": "Solicitar atendimento preventivo",
+    "orgao": "Corpo de Bombeiros Militar",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "960",
+    "nome": "Atender ocorrências flagranciais em decorrência de crimes de menor potencial ofensivo",
+    "orgao": "Polícia Militar do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "494",
+    "nome": "Registrar manifestações e pedidos de acesso a informações - Ouvidoria Setorial da SSPGO",
+    "orgao": "Secretaria de Estado da Segurança Pública",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "497",
+    "nome": "Solicitar Declarações, Certidões e Outros Documentos do IML",
+    "orgao": "Secretaria de Estado da Segurança Pública",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "901",
+    "nome": "Solicitar Adaptação de Estudos",
+    "orgao": "Secretaria de Estado da Educação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "382",
+    "nome": "Ajustar matrícula na graduação",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "464",
+    "nome": "Solicitar Portabilidade do Ipasgo Saúde",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "392",
+    "nome": "Revalidação de diploma de graduação estrangeiro",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "424",
+    "nome": "Reingresso em curso de graduação",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "406",
+    "nome": "Ingresso em curso de graduação por meio de transferência de outra Instituição de Ensino Superior",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "408",
+    "nome": "Sugerir Pauta para Programas de Entretenimento da TV Brasil Central",
+    "orgao": "Agência Brasil Central",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "465",
+    "nome": "Participar dos projetos de Iniciação Esportiva",
+    "orgao": "Secretaria de Estado do Esporte e Lazer",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "476",
+    "nome": "Solicitar Realização de Esterilização Cirúrgica (Laqueadura / Vasectomia)",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "499",
+    "nome": "Participar de Ruas de Lazer",
+    "orgao": "Secretaria de Estado do Esporte e Lazer",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "487",
+    "nome": "Receber orientação sobre linhas de créditos para setor do turismo",
+    "orgao": "Agência Estadual de Turismo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "488",
+    "nome": "Participar de atividade física para o bem estar e alto rendimento da pessoa com deficiência",
+    "orgao": "Secretaria de Estado do Esporte e Lazer",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "520",
+    "nome": "Solicitar benefício de Pensão por Morte",
+    "orgao": "Goiás Previdência",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "427",
+    "nome": "Receber material esportivo para município",
+    "orgao": "Secretaria de Estado do Esporte e Lazer",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "412",
+    "nome": "Solicitar transferência de município do veículo dentro do estado de Goiás",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "393",
+    "nome": "Solicitar Informações de Imprensa",
+    "orgao": "Secretaria de Estado da Casa Militar",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "395",
+    "nome": "Obter Informações Sobre Terras Devolutas no Estado de Goiás",
+    "orgao": "Secretaria de Estado de Agricultura, Pecuária e Abastecimento",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "478",
+    "nome": "Frequentar o centro de Referência de Alto Rendimento",
+    "orgao": "Secretaria de Estado do Esporte e Lazer",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "481",
+    "nome": "Transferir Dependentes em caso de falecimento do Titular",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "929",
+    "nome": "Realizar exame microbiológico de amostra clínica e antibiograma",
+    "orgao": "Agência Goiana de Defesa Agropecuária",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "437",
+    "nome": "Registrar reclamação presencial junto ao PROCON",
+    "orgao": "Secretaria de Estado da Segurança Pública",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "490",
+    "nome": "Denunciar Irregularidade Cometida por Servidor da Segurança Pública de Goiás",
+    "orgao": "Secretaria de Estado da Segurança Pública",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1777",
+    "nome": "Solicitar Capacitação Sobre Políticas Públicas da Pessoa com Deficiência",
+    "orgao": "Secretaria de Estado de Desenvolvimento Social",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "521",
+    "nome": "Emitir Certidão Positiva de Débito com Efeitos de Negativa – Secretaria da Economia de Goiás",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "458",
+    "nome": "Emissão de declarações para orientadores de IC&T e alunos de IC&T.",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "459",
+    "nome": "Registro de pedidos de Patentes para garantir a Propriedade Intelectual.",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "461",
+    "nome": "Emissão de pareceres éticos para pesquisas envolvendo seres humanos",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "882",
+    "nome": "Solicitar o reconhecimento ou renovação do reconhecimento do curso de nível superior",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "986",
+    "nome": "Solicitar ligação de esgoto - SANEAGO",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "491",
+    "nome": "Regularizar Situação Financeira",
+    "orgao": "Instituto de Assistência dos Servidores Públicos do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "492",
+    "nome": "Criação de Empresa Júnior",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "388",
+    "nome": "Locar Espaços Publicitários",
+    "orgao": "Agência Brasil Central",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "987",
+    "nome": "Solicitar Ligação de Água e/ou Esgoto Provisória",
+    "orgao": "Saneamento de Goiás S.A.",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "532",
+    "nome": "Obter Relatório de Notas Fiscais Produtor Rural",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "430",
+    "nome": "Emissão de declaração de vínculo na graduação",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "431",
+    "nome": "Receber fomento para esporte e lazer",
+    "orgao": "Secretaria de Estado do Esporte e Lazer",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "365",
+    "nome": "Revisão de instrumentos avaliativos",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "931",
+    "nome": "Solicitar ligação de Água - CODEGO",
+    "orgao": "Companhia de Desenvolvimento Economico de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "396",
+    "nome": "Emitir Título Definitivo de Domínio de Terras",
+    "orgao": "Secretaria de Estado de Agricultura, Pecuária e Abastecimento",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "398",
+    "nome": "Emitir Certidão de Inteiro Teor de Titulo Definitivo",
+    "orgao": "Secretaria de Estado de Agricultura, Pecuária e Abastecimento",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "399",
+    "nome": "Emitir Declaração de Aptidão ao Pronaf A e/ou AC - DAP",
+    "orgao": "Secretaria de Estado de Agricultura, Pecuária e Abastecimento",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "483",
+    "nome": "Obter Informações Geológicas do Estado de Goiás",
+    "orgao": "Secretaria de Estado de Indústria, Comércio e Serviços",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "462",
+    "nome": "Solicitar Atendimento Assistencial às Vítimas de Violência contra a Mulher",
+    "orgao": "Secretaria de Estado de Desenvolvimento Social",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "932",
+    "nome": "Solicitar ligação de esgoto - CODEGO",
+    "orgao": "Companhia de Desenvolvimento Economico de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "957",
+    "nome": "Atender ocorrências relacionadas ao Trânsito de Veículos",
+    "orgao": "Polícia Militar do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "440",
+    "nome": "Solicitar Melhorias de infraestrutura Rural - Estradas Vicinais e Energia Elétrica",
+    "orgao": "Secretaria de Estado de Agricultura, Pecuária e Abastecimento",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "501",
+    "nome": "Prestar Contas dos benefícios recebidos - FAPEG",
+    "orgao": "Fundação de Amparo à Pesquisa do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "502",
+    "nome": "Obter informações sobre procedimento licitatório",
+    "orgao": "Secretaria de Estado da Segurança Pública",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "958",
+    "nome": "Atender Ocorrências Envolvendo Crimes Ambientais",
+    "orgao": "Polícia Militar do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "493",
+    "nome": "Solicitar Via de Laudo do IML",
+    "orgao": "Secretaria de Estado da Segurança Pública",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "391",
+    "nome": "Prorrogação do prazo para integralização curricular",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1938",
+    "nome": "Solicitar Recadastramento de Aposentado, Militar Inativo e Pensionista - Correspondência",
+    "orgao": "Goiás Previdência",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1517",
+    "nome": "Solicitar Cartão de Estacionamento para Pessoa Autista",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1937",
+    "nome": "Solicitar Recadastramento de Aposentado, Militar Inativo e Pensionista - Videoconferência",
+    "orgao": "Goiás Previdência",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "884",
+    "nome": "Denunciar instituição de ensino",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "87",
+    "nome": "Obter Assessoria na Área de Organização Social",
+    "orgao": "Agência Goiana de Assistência Técnica, Extensão Rural e Pesquisa Agropecuária",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "664",
+    "nome": "Solicitar o Cartão de Estacionamento para Pessoa Idosa",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "2257",
+    "nome": "Solicitar a cessão de uso do Centro Cultural Oscar Niemeyer",
+    "orgao": "Secretaria de Estado da Retomada",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "296",
+    "nome": "Adquirir Mudas de Espécies Nativas do Cerrado",
+    "orgao": "Agência Goiana de Assistência Técnica, Extensão Rural e Pesquisa Agropecuária",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1757",
+    "nome": "Solicitar Carteira de Identificação da Pessoa Autista",
+    "orgao": "Secretaria de Estado de Desenvolvimento Social",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1457",
+    "nome": "Solicitar transporte para tratamento fora de Goiás - TFD",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "934",
+    "nome": "Alienação de Bens e Imóveis",
+    "orgao": "Companhia de Desenvolvimento Economico de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "787",
+    "nome": "Obter Certidão Nada Consta de Auditoria",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1150",
+    "nome": "Solicitar Efeito Suspensivo",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1234",
+    "nome": "Solicitar Perícia na Junta Médica do DETRAN",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1235",
+    "nome": "Solicitar orientações para construção de rotas, roteiros e produtos turísticos.",
+    "orgao": "Agência Estadual de Turismo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "741",
+    "nome": "Solicitar Autorização Para Saída de Obras de Arte do País",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "878",
+    "nome": "Solicitar o credenciamento e o recredenciamento de universidades, faculdades, centro universitários e campus universitários",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "758",
+    "nome": "Solicitar Veracidade e Autenticidade de Certificado ou Diploma emitido por Instituição do Sistema de Ensino de Goiás",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1206",
+    "nome": "Obter Restituição de Taxa Ambiental",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "738",
+    "nome": "Solicitar Tombamento de Bens Materiais",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "797",
+    "nome": "Solicitar informações de bloqueio e/ou restrições em veículo",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "836",
+    "nome": "Solicitar o credenciamento/recredenciamento da instituição e a autorização/renovação de autorização de projetos de cursos de Formação Inicial e Continuada - FIC",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1230",
+    "nome": "Acessar ao Programa Mais Crédito",
+    "orgao": "Secretaria de Estado da Retomada",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "856",
+    "nome": "Solicitar autorização para avaliação para obter o certificado do ensino fundamental e/ou ensino médio",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "874",
+    "nome": "Solicitar o credenciamento da instituição de ensino e autorização de cursos da educação básica",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1229",
+    "nome": "Acessar Vagas de Emprego",
+    "orgao": "Secretaria de Estado da Retomada",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "752",
+    "nome": "Outorga de grau extraordinária",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "798",
+    "nome": "Solicitar a autorização para o aproveitamento de estudos de nível superior para nível técnico",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1228",
+    "nome": "Solicitar Abertura de Cooperativa",
+    "orgao": "Secretaria de Estado da Retomada",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "2157",
+    "nome": "Solicitar Exame Médico Admissional",
+    "orgao": "Secretaria de Estado da Administração",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "740",
+    "nome": "Solicitar Registro de Bem Imaterial",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "728",
+    "nome": "Alteração do nome civil para o nome social em registros oficiais",
+    "orgao": "Universidade Estadual de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "875",
+    "nome": "Solicitar o recredenciamento da instituição de ensino e a renovação de autorização para continuar a ofertar cursos da educação básica",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "691",
+    "nome": "Solicitar Registro e Emplacamento de Ciclomotor (cinquentinha)",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1997",
+    "nome": "Participar do Programa de Renda Para Mulheres em Situação de Violência Doméstica e Familiar - GOIÁS POR ELAS",
+    "orgao": "Secretaria de Estado de Desenvolvimento Social",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "869",
+    "nome": "Solicitar o credenciamento de instituição de ensino e autorização de curso técnico ou curso tecnólogo",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "799",
+    "nome": "Solicitar Regularização ou Validação de Estudos Realizados em Instituição de Ensino do Estado de Goiás",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "785",
+    "nome": "Solicitar consultas especializadas e procedimentos ambulatoriais ofertados nas unidades sob gestão estadual / conveniadas com o Estado de Goiás",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "834",
+    "nome": "Solicitar Restituição de Fiança Crime",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1148",
+    "nome": "Emitir Certidão de Embargos Ambientais",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "870",
+    "nome": "Solicitar o recredenciamento da instituição de ensino e a renovação da autorização para continuar a ofertar curso técnico ou curso tecnólogo",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1202",
+    "nome": "Solicitar a Validação dos Estudos da Educação Básica Realizados no Exterior.",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "600",
+    "nome": "Agendar Visitas ao Arquivo Histórico Estadual de Goiás",
+    "orgao": "Secretaria de Estado da Cultura",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "710",
+    "nome": "Registrar Óbito no Cadastro de Contribuintes da Secretaria de Economia de Goiás",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1437",
+    "nome": "Solicitar ajuda de custo para tratamento fora de Goiás - TFD",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "2698",
+    "nome": "Solicitar Atendimento para Outros Assuntos do ITCD",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1557",
+    "nome": "Solicitar Alteração de DARE ou GNRE Preenchido Incorretamente",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1497",
+    "nome": "Solicitar Certidão de Localização de Imóveis Versão Simplificada (LDA) por Procuração ou Inventário",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "922",
+    "nome": "Solicitar Histórico Escolar",
+    "orgao": "Secretaria de Estado da Educação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1120",
+    "nome": "Solicitar Regravação número de Chassi ou Remarcar",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1040",
+    "nome": "Obter Pedido de manifestação à Ouvidoria",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1065",
+    "nome": "Solicitar Credenciamento de Entidades e Organizações da Sociedade Civil",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1066",
+    "nome": "Obter Projeto Arquitetônico para construção de Casas e/ou Equipamentos Comunitários",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1042",
+    "nome": "Solicitar desarquivamento de documentos do IML",
+    "orgao": "Secretaria de Estado da Segurança Pública",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1068",
+    "nome": "Solicitar Nomeação de Tradutor Ad- HOC",
+    "orgao": "Junta Comercial do Estado de Goiás",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1300",
+    "nome": "Solicitar Averbação de Cursos de Capacitação Profissional",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1070",
+    "nome": "Solicitar Expedição e Registro de Certificados de Projetos da Educação de Jovens e Adultos",
+    "orgao": "Secretaria de Estado da Educação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1498",
+    "nome": "Solicitar Avaliação de Limites Municipais",
+    "orgao": "Secretaria Geral de Governo",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1029",
+    "nome": "Pagar faturas e boletos de Geração e Transmissão de rede básica",
+    "orgao": "Celg GT",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1056",
+    "nome": "Solicitar o desbloqueio de recursos do Programa Habitar Melhor (Cheque Moradia)",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1044",
+    "nome": "Solicitar transplante de Rins inter vivos",
+    "orgao": "Secretaria de Estado da Saúde",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1037",
+    "nome": "Emitir prestação de imóveis financiados pela extinta Companhia de Habitação de Goiás - COHAB-GO",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1089",
+    "nome": "Solicitar Crédito Empresarial",
+    "orgao": "Agência de Fomento de Goiás S/A",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1061",
+    "nome": "Solicitar Cópia do Contrato de beneficiário contemplado em Convênio junto a AGEHAB",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1062",
+    "nome": "Solicitar Atendimento Educacional Hospitalar ou Domiciliar para Estudantes",
+    "orgao": "Secretaria de Estado da Educação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1090",
+    "nome": "Solicitar lista dos objetos de estudo/projetos de desestatização",
+    "orgao": "Goiás Parcerias",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "886",
+    "nome": "Protocolar Processo de Defesa do Simples Nacional",
+    "orgao": "Secretaria de Estado da Economia",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1038",
+    "nome": "Emitir segunda via de prestação de imóveis financiados pela extinta Companhia de Habitação de Goiás - COHAB-GO",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1034",
+    "nome": "Agendar Visita e Receber Assistência Técnica Agropecuária",
+    "orgao": "Agência Goiana de Assistência Técnica, Extensão Rural e Pesquisa Agropecuária",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1058",
+    "nome": "Obter Supervisão Técnica Social para Municípios e Entidades",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1033",
+    "nome": "Solicitar modificação operacional nas linhas intermunicipais",
+    "orgao": "Agência Goiana de Regulação, Controle e Fiscalização de Serviços Públicos",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1039",
+    "nome": "Obter Acesso de Informações da AGEHAB",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1035",
+    "nome": "Obter Capacitação na Área de Organização Rural",
+    "orgao": "Agência Goiana de Assistência Técnica, Extensão Rural e Pesquisa Agropecuária",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1059",
+    "nome": "Solicitar Cópia de Convênio junto a AGEHAB",
+    "orgao": "Agência Goiana de Habitação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1060",
+    "nome": "Solicitar Atendimento Educacional para o Estudante com Altas Habilidades/Superdotação",
+    "orgao": "Secretaria de Estado da Educação",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "347",
+    "nome": "Solicitar regravação ou substituição de motor",
+    "orgao": "Departamento Estadual de Trânsito",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1857",
+    "nome": "Solicitar Recadastramento de Aposentado, Militar Inativo e Pensionista - Presencial",
+    "orgao": "Goiás Previdência",
+    "tipo": "Presencial"
+  },
+  {
+    "id": "1305",
+    "tipo": "",
+    "nome": "Solicitar Apoio para os Municípios do Entorno do Distrito Federal",
+    "orgao": "Secretaria de Estado do Entorno do Distrito Federal"
+  },
+  {
+    "id": "1345",
+    "tipo": "",
+    "nome": "Solicitar Licença Sanitária",
+    "orgao": "Secretaria de Estado da Saúde"
+  },
+  {
+    "id": "1353",
+    "tipo": "",
+    "nome": "Solicitar Renovação de Licença Sanitária",
+    "orgao": "Secretaria de Estado da Saúde"
+  },
+  {
+    "id": "1377",
+    "tipo": "",
+    "nome": "Consultar Empresas Credenciadas para Vistoria Veicular",
+    "orgao": "Departamento Estadual de Trânsito"
+  },
+  {
+    "id": "1398",
+    "tipo": "",
+    "nome": "Consultar CNAE Fiscal",
+    "orgao": "Secretaria de Estado da Economia"
+  },
+  {
+    "id": "1538",
+    "tipo": "",
+    "nome": "Cadastrar Procurador no Domicílio Tributário Eletrônico (DTE)",
+    "orgao": "Secretaria de Estado da Economia"
+  },
+  {
+    "id": "1539",
+    "tipo": "",
+    "nome": "Credenciar-se no Domicílio Tributário Eletrônico (DTE)",
+    "orgao": "Secretaria de Estado da Economia"
+  },
+  {
+    "id": "1558",
+    "tipo": "",
+    "nome": "Recorrer do Índice de Participação dos Municípios (IPM) Provisório",
+    "orgao": "Secretaria de Estado da Economia"
+  },
+  {
+    "id": "1559",
+    "tipo": "",
+    "nome": "Solicitar Consulta Formal sobre a Legislação Tributária Estadual",
+    "orgao": "Secretaria de Estado da Economia"
+  },
+  {
+    "id": "1677",
+    "tipo": "",
+    "nome": "Regularizar Débitos de Multas de Trânsito",
+    "orgao": "Departamento Estadual de Trânsito"
+  },
+  {
+    "id": "2477",
+    "tipo": "",
+    "nome": "Cadastrar Usuários para Acessar os Dados do COÍNDICE/ICMS",
+    "orgao": "Secretaria de Estado da Economia"
+  },
+  {
+    "id": "2777",
+    "tipo": "",
+    "nome": "Consultar Alvará Sanitário",
+    "orgao": "Secretaria de Estado da Saúde"
+  },
+  {
+    "id": "2798",
+    "tipo": "",
+    "nome": "Cadastrar Terceiro - SUVISA",
+    "orgao": "Secretaria de Estado da Saúde"
+  },
+  {
+    "id": "2817",
+    "tipo": "",
+    "nome": "Emitir Alvará de Licença Sanitária",
+    "orgao": "Secretaria de Estado da Saúde"
+  },
+  {
+    "id": "2877",
+    "tipo": "",
+    "nome": "Consultar Processo de Licenciamento Ambiental",
+    "orgao": "Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável"
+  },
+  {
+    "id": "2897",
+    "tipo": "",
+    "nome": "Solicitar Renovação da Carteira Nacional de Habilitação pelo WhatsApp",
+    "orgao": "Departamento Estadual de Trânsito"
+  },
+  {
+    "id": "2917",
+    "tipo": "",
+    "nome": "Concorrer a Vagas nos Colégios Estaduais da Polícia Militar de Goiás",
+    "orgao": "Polícia Militar do Estado de Goiás"
+  },
+  {
+    "id": "2957",
+    "tipo": "",
+    "nome": "Consultar o Andamento das Solicitações de Conciliação ou Mediação",
+    "orgao": "Tribunal de Justiça do Estado de Goiás"
+  },
+  {
+    "id": "2958",
+    "tipo": "",
+    "nome": "Solicitar Conciliação Pré-Processual para Superendividamento",
+    "orgao": "Tribunal de Justiça do Estado de Goiás"
+  },
+  {
+    "id": "2977",
+    "tipo": "",
+    "nome": "Solicitar Conciliação ou Mediação Processual",
+    "orgao": "Tribunal de Justiça do Estado de Goiás"
+  },
+  {
+    "id": "2978",
+    "tipo": "",
+    "nome": "Solicitar Conciliação Pré-Processual Cível",
+    "orgao": "Tribunal de Justiça do Estado de Goiás"
+  },
+  {
+    "id": "2979",
+    "tipo": "",
+    "nome": "Solicitar Mediação Pré-Processual Familiar",
+    "orgao": "Tribunal de Justiça do Estado de Goiás"
+  },
+  {
+    "id": "2980",
+    "tipo": "",
+    "nome": "Solicitar Conciliação Pré-Processual em Saúde",
+    "orgao": "Tribunal de Justiça do Estado de Goiás"
+  },
+  {
+    "id": "403",
+    "tipo": "",
+    "nome": "Solicitar credenciamento de usuário para acesso ao COÍNDICE/ICMS",
+    "orgao": "Secretaria de Estado da Economia"
+  },
+  {
+    "id": "429",
+    "tipo": "",
+    "nome": "Solicitar Regime Especial de Tributação (TARE)",
+    "orgao": "Secretaria de Estado da Economia"
+  },
+  {
+    "id": "730",
+    "tipo": "",
+    "nome": "Solicitar Cancelamento de Termo de Acordo de Regime Especial (TARE)",
+    "orgao": "Secretaria de Estado da Economia"
+  },
+  {
+    "id": "849",
+    "tipo": "",
+    "nome": "Gerenciar Cadastro Fiscal na Secretaria da Economia",
+    "orgao": "Secretaria de Estado da Economia"
+  }
+]

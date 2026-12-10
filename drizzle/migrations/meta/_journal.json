@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1790176023611,
+      "tag": "0000_create_preauthorized_comment_users",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1790253296337,
+      "tag": "0001_add_preauthorized_access_profiles",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1790253360639,
+      "tag": "0002_authorize_full_access_profiles",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1790254913472,
+      "tag": "0003_add_public_preauthorized_email_check",
+      "breakpoints": true
+    }
+  ]
+}
