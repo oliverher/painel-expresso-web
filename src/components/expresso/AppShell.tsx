@@ -25,6 +25,7 @@ import {
   Users,
   BookMarked,
   Menu,
+  Activity,
 } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { cn } from "@/lib/utils";
@@ -45,6 +46,11 @@ const NAV = [
   { to: "/web-logado", label: "Portal EXPRESSO Web (logado)", icon: Lock },
   { to: "/app", label: "EXPRESSO App", icon: Smartphone },
   { to: "/whatsapp", label: "EXPRESSO WhatsApp", icon: MessageCircle },
+  {
+    to: "/monitoramento-whatsapp",
+    label: "Monitoramento dos Serviços no Whatsapp",
+    icon: Activity,
+  },
   { to: "/servicos", label: "Serviços Avaliados", icon: Boxes },
   { to: "/melhorias", label: "Pontos de Melhoria", icon: AlertTriangle },
   { to: "/destaques", label: "Pontos de Destaque", icon: Sparkles },

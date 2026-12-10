@@ -21,6 +21,7 @@ import { Route as DestaquesRouteImport } from './routes/destaques'
 import { Route as EntendaNpsRouteImport } from './routes/entenda-nps'
 import { Route as MelhoriasRouteImport } from './routes/melhorias'
 import { Route as MetodologiaRouteImport } from './routes/metodologia'
+import { Route as MonitoramentoWhatsappRouteImport } from './routes/monitoramento-whatsapp'
 import { Route as RelatoriosRouteImport } from './routes/relatorios'
 import { Route as ServicosRouteImport } from './routes/servicos'
 import { Route as VaptVuptRouteImport } from './routes/vapt-vupt'
@@ -89,6 +90,11 @@ const MetodologiaRoute = MetodologiaRouteImport.update({
   path: '/metodologia',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MonitoramentoWhatsappRoute = MonitoramentoWhatsappRouteImport.update({
+  id: '/monitoramento-whatsapp',
+  path: '/monitoramento-whatsapp',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const RelatoriosRoute = RelatoriosRouteImport.update({
   id: '/relatorios',
   path: '/relatorios',
@@ -138,6 +144,7 @@ export interface FileRoutesByFullPath {
   '/entenda-nps': typeof EntendaNpsRoute
   '/melhorias': typeof MelhoriasRoute
   '/metodologia': typeof MetodologiaRoute
+  '/monitoramento-whatsapp': typeof MonitoramentoWhatsappRoute
   '/relatorios': typeof RelatoriosRoute
   '/servicos': typeof ServicosRoute
   '/vapt-vupt': typeof VaptVuptRoute
@@ -159,6 +166,7 @@ export interface FileRoutesByTo {
   '/entenda-nps': typeof EntendaNpsRoute
   '/melhorias': typeof MelhoriasRoute
   '/metodologia': typeof MetodologiaRoute
+  '/monitoramento-whatsapp': typeof MonitoramentoWhatsappRoute
   '/relatorios': typeof RelatoriosRoute
   '/servicos': typeof ServicosRoute
   '/vapt-vupt': typeof VaptVuptRoute
@@ -181,6 +189,7 @@ export interface FileRoutesById {
   '/entenda-nps': typeof EntendaNpsRoute
   '/melhorias': typeof MelhoriasRoute
   '/metodologia': typeof MetodologiaRoute
+  '/monitoramento-whatsapp': typeof MonitoramentoWhatsappRoute
   '/relatorios': typeof RelatoriosRoute
   '/servicos': typeof ServicosRoute
   '/vapt-vupt': typeof VaptVuptRoute
@@ -204,6 +213,7 @@ export interface FileRouteTypes {
     | '/entenda-nps'
     | '/melhorias'
     | '/metodologia'
+    | '/monitoramento-whatsapp'
     | '/relatorios'
     | '/servicos'
     | '/vapt-vupt'
@@ -225,6 +235,7 @@ export interface FileRouteTypes {
     | '/entenda-nps'
     | '/melhorias'
     | '/metodologia'
+    | '/monitoramento-whatsapp'
     | '/relatorios'
     | '/servicos'
     | '/vapt-vupt'
@@ -246,6 +257,7 @@ export interface FileRouteTypes {
     | '/entenda-nps'
     | '/melhorias'
     | '/metodologia'
+    | '/monitoramento-whatsapp'
     | '/relatorios'
     | '/servicos'
     | '/vapt-vupt'
@@ -268,6 +280,7 @@ export interface RootRouteChildren {
   EntendaNpsRoute: typeof EntendaNpsRoute
   MelhoriasRoute: typeof MelhoriasRoute
   MetodologiaRoute: typeof MetodologiaRoute
+  MonitoramentoWhatsappRoute: typeof MonitoramentoWhatsappRoute
   RelatoriosRoute: typeof RelatoriosRoute
   ServicosRoute: typeof ServicosRoute
   VaptVuptRoute: typeof VaptVuptRoute
@@ -363,6 +376,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MetodologiaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/monitoramento-whatsapp': {
+      id: '/monitoramento-whatsapp'
+      path: '/monitoramento-whatsapp'
+      fullPath: '/monitoramento-whatsapp'
+      preLoaderRoute: typeof MonitoramentoWhatsappRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/relatorios': {
       id: '/relatorios'
       path: '/relatorios'
@@ -428,6 +448,7 @@ const rootRouteChildren: RootRouteChildren = {
   EntendaNpsRoute: EntendaNpsRoute,
   MelhoriasRoute: MelhoriasRoute,
   MetodologiaRoute: MetodologiaRoute,
+  MonitoramentoWhatsappRoute: MonitoramentoWhatsappRoute,
   RelatoriosRoute: RelatoriosRoute,
   ServicosRoute: ServicosRoute,
   VaptVuptRoute: VaptVuptRoute,
