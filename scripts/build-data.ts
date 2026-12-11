@@ -13,6 +13,7 @@ import { join } from "node:path";
 import { loadDataset } from "../src/lib/expresso/parser";
 import { decodeEvaluations, encodeEvaluations } from "../src/lib/expresso/dataset-codec";
 import type { Channel, Evaluation } from "../src/lib/expresso/types";
+import { maskCpfs } from "../src/lib/expresso/mask-pii";
 
 const ROOT = process.cwd();
 const PUBLIC_DIR = join(ROOT, "public");
@@ -72,6 +73,22 @@ async function main() {
   for (const m of missing) console.warn(`  (ausente, ignorada) ${m}`);
 
   const ds = await loadDataset(present);
+
+  // LGPD: nenhum CPF (em qualquer campo de texto) vai para os arquivos publicados.
+  let cpfMasked = 0;
+  for (const e of ds.evaluations as unknown as Record<string, unknown>[]) {
+    for (const k of Object.keys(e)) {
+      const v = e[k];
+      if (typeof v === "string") {
+        const m = maskCpfs(v);
+        if (m !== v) {
+          e[k] = m;
+          cpfMasked++;
+        }
+      }
+    }
+  }
+  console.log(`CPFs mascarados: ${cpfMasked} campo(s)`);
 
   const byMonth = new Map<number, Evaluation[]>();
   for (const e of ds.evaluations) {

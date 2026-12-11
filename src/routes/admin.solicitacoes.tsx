@@ -1,4 +1,5 @@
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
+import { maskCpfDisplay } from "@/lib/expresso/mask-pii";
 import { useServerFn } from "@tanstack/react-start";
 import { useEffect, useMemo, useState } from "react";
 import {
@@ -348,7 +349,7 @@ function RequestCard({ req, onChanged }: { req: AccessRequest; onChanged: () => 
           <span className="text-muted-foreground">Cargo:</span> {req.cargo}
         </div>
         <div>
-          <span className="text-muted-foreground">CPF:</span> {req.cpf}
+          <span className="text-muted-foreground">CPF:</span> {maskCpfDisplay(req.cpf)}
         </div>
         {req.telefone && (
           <div>
