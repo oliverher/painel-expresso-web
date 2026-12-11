@@ -34,6 +34,7 @@ import { MonthProvider, useMonth, MONTH_OPTIONS, monthLabel } from "@/lib/expres
 import { useAuth } from "@/lib/auth-context";
 import { Expresso, withExpresso } from "./Brand";
 import { Sheet, SheetContent, SheetTitle } from "@/components/ui/sheet";
+import goiasLogo from "@/assets/goias-estado-white.png";
 
 const NAV = [
   { to: "/capa", label: "Capa", icon: BookOpen },
@@ -322,16 +323,8 @@ function AppShellInner() {
   return (
     <div className="flex min-h-screen w-full bg-background">
       <aside className="sticky top-0 hidden h-screen w-72 shrink-0 flex-col bg-sidebar text-sidebar-foreground lg:flex">
-        <div className="flex items-center gap-3 border-b border-sidebar-border px-6 py-5">
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gold text-gold-foreground font-display text-lg font-bold">
-            E
-          </div>
-          <div>
-            <div className="font-display text-sm font-bold leading-tight">
-              <Expresso />
-            </div>
-            <div className="text-[11px] text-sidebar-foreground/70">Painel Executivo</div>
-          </div>
+        <div className="border-b border-sidebar-border px-6 py-5">
+          <SidebarBrand />
         </div>
         <nav className="flex-1 overflow-y-auto px-3 py-4">
           <NavList path={path} />
@@ -348,16 +341,8 @@ function AppShellInner() {
         >
           <SheetTitle className="sr-only">Menu</SheetTitle>
           <div className="flex h-full flex-col">
-            <div className="flex items-center gap-3 border-b border-sidebar-border px-5 py-4">
-              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gold font-display text-base font-bold text-gold-foreground">
-                E
-              </div>
-              <div className="font-display text-sm font-bold leading-tight">
-                <Expresso />
-                <div className="text-[11px] font-normal text-sidebar-foreground/70">
-                  Painel Executivo
-                </div>
-              </div>
+            <div className="border-b border-sidebar-border px-5 py-4">
+              <SidebarBrand />
             </div>
             <nav className="flex-1 overflow-y-auto px-3 py-3">
               <NavList path={path} />
@@ -410,6 +395,31 @@ function AppShellInner() {
         </main>
       </div>
     </div>
+  );
+}
+
+/** Logo do Estado + marca do painel; leva à Visão Geral. */
+function SidebarBrand() {
+  return (
+    <Link
+      to="/"
+      aria-label="Ir para a Visão Geral"
+      title="Ir para a Visão Geral"
+      className="group flex items-center gap-3 rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-gold"
+    >
+      <img
+        src={goiasLogo}
+        alt="Estado de Goiás"
+        className="h-11 w-auto shrink-0 transition-opacity group-hover:opacity-80"
+      />
+      <span aria-hidden className="h-9 w-px shrink-0 bg-sidebar-foreground/25" />
+      <div className="min-w-0">
+        <div className="font-display text-sm font-bold leading-tight">
+          <Expresso />
+        </div>
+        <div className="text-[11px] leading-tight text-sidebar-foreground/70">Painel Executivo</div>
+      </div>
+    </Link>
   );
 }
 
