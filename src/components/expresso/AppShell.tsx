@@ -17,7 +17,6 @@ import {
   AlertCircle,
   Calendar,
   FileText,
-  BookOpen,
   HelpCircle,
   LogIn,
   LogOut,
@@ -37,7 +36,6 @@ import { Sheet, SheetContent, SheetTitle } from "@/components/ui/sheet";
 import goiasLogo from "@/assets/goias-estado-white.png";
 
 const NAV = [
-  { to: "/capa", label: "Capa", icon: BookOpen },
   { to: "/", label: "Visão Geral", icon: LayoutDashboard },
   { to: "/metodologia", label: "Conheça a Metodologia", icon: BookMarked },
   { to: "/entenda-nps", label: "Entenda o NPS", icon: HelpCircle },

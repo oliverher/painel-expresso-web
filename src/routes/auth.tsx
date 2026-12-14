@@ -40,7 +40,7 @@ function AuthPage() {
 
   useEffect(() => {
     if (!loading && user && hasCommentsAccess) {
-      nav({ to: "/comentarios" });
+      nav({ to: "/" });
     }
   }, [loading, user, hasCommentsAccess, nav]);
 
