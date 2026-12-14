@@ -12,4 +12,15 @@ export default defineConfig({
   tanstackStart: {
     server: { entry: "server" },
   },
+  // Os scripts ficam em /static (e não em /assets) para que navegadores que guardaram
+  // um "404" antigo de /assets busquem tudo de novo.
+  vite: { build: { assetsDir: "static" } },
+  // Sem cache "immutable": a regra valia também para respostas 404, e um arquivo pedido
+  // durante uma publicação ficava quebrado no navegador por um ano.
+  nitro: {
+    // @ts-expect-error o tipo do Lovable não lista routeRules, mas o Nitro recebe a opção
+    routeRules: {
+      "/static/**": { headers: { "cache-control": "public, max-age=0, must-revalidate" } },
+    },
+  },
 });
